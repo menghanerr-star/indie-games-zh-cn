@@ -9,7 +9,9 @@ from tcod import libtcodpy as tc
 warnings.filterwarnings('ignore',category=FutureWarning, module=r'(__main__|xp_loader|zh_display)')
 words=json.loads(Path(__file__).with_name('armcom2.zh.json').read_text('utf8'))
 months='January February March April May June July August September October November December'.split()
-parts=sorted([k for k in words if len(k)>=4 and k not in ('Normal','Clear','Your','After','While','None','The')],key=len,reverse=True)
+parts=sorted([k for k in words if len(k)>=4 and '{0}' not in k and k not in ('Normal','Clear','Your','After','While','None','The')],key=len,reverse=True)
+patterns=[(re.compile('(.+?)'.join(map(re.escape,re.split(r'\{\d+\}',k)))),v)
+          for k,v in words.items() if '{0}' in k]
 terms=re.compile(r'(?<![a-zA-Z])(?:'+'|'.join(map(re.escape,parts))+r')(?![a-zA-Z])')
 dates=re.compile(r'\b('+'|'.join(months)+r') (\d+), (\d{4})\b')
 @lru_cache(maxsize=4096)
@@ -19,6 +21,11 @@ def translate(value):
     if key in words: return value.replace(key,words[key])
     if not re.search(r'[A-Za-z]{3}',key): return value
     value=dates.sub(lambda m:f'{m[3]}年{months.index(m[1])+1}月{m[2]}日',value)
+    for pattern,template in patterns:
+        match=pattern.fullmatch(value.strip())
+        if match:
+            fields=[words.get(item,item) for item in match.groups()]
+            return value.replace(match[0],template.format(*fields))
     value=re.sub(r'日 to$', '日至', value)
     return terms.sub(lambda m:words[m[0]],value)
 

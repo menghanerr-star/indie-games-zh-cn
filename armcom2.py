@@ -17,6 +17,16 @@ def patch(source):
     source = source.replace('libtcod.console_print_ex(', 'display.print_ex(')
     source = source.replace('libtcod.console_print(', 'display.print(')
     source = source.replace('libtcod.RENDERER_OPENGL2', 'libtcod.RENDERER_SDL2')
+    # A clear sky and the Delete key use the same English label.
+    a = source.index('def DisplayWeatherInfo(console):')
+    b = source.index('\ndef ', a + 1)
+    weather = source[a:b]
+    for label in ('Cloud Cover', 'Ground'):
+        match = "campaign_day.weather[" + repr(label) + "])"
+        if weather.count(match) != 1:
+            raise ValueError('天气显示函数与预期不一致')
+        weather = weather.replace(match, repr(label + ': ') + ' + ' + match)
+    source = source[:a] + weather + source[b:]
     return '# Modified for Simplified Chinese and Python tcod 16.2.3 under GPLv3+\n' + source
 
 def build(origin, target):
