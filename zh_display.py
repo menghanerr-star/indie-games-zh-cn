@@ -44,6 +44,18 @@ def translate(value):
     return terms.sub(lambda m:words[m[0]],value)
 
 def wrap(text,width=70,**kwargs):
+    # Unit descriptions have hand-set line and paragraph breaks for the
+    # narrowest panel. Rejoin short lines when a wider menu has room.
+    entry=words.get(text.strip(),'')
+    if '\n' in entry and width>=25 and not kwargs:
+        lines=[]
+        for block in entry.split('\n\n'):
+            if lines:lines.append('')
+            if len(block.replace('\n',''))<=width:
+                lines.append(block.replace('\n',''))
+            else:
+                lines.extend(block.split('\n'))
+        return lines
     text=translate(text)
     if not re.search(r'[\u4e00-\u9fff]',text) or width<4 or kwargs.keys()-{'subsequent_indent'}:
         return textwrap.wrap(text,width,**kwargs)
@@ -110,10 +122,10 @@ class Display:
         draw.text((w//2,h//2-1),ch,font=self.font,fill=255,anchor='mm')
         self.sheet.set_tile(ord(ch),np.asarray(mask))
         self.done.add(ch)
-    def print(self,con,x,y,value):
-        self.print_ex(con,x,y,tc.BKGND_DEFAULT,tc.LEFT,value)
-    def print_ex(self,con,x,y,flag,align,value):
-        out=translate(value)
+    def print(self,con,x,y,value,*,literal=False):
+        self.print_ex(con,x,y,tc.BKGND_DEFAULT,tc.LEFT,value,literal=literal)
+    def print_ex(self,con,x,y,flag,align,value,*,literal=False):
+        out=value if literal else translate(value)
         if not isinstance(out,str) or out.isascii():
             return tc.console_print_ex(con,int(x),int(y),flag,align,out)
         # Explicitly place one glyph per console cell to avoid East Asian double-width drift.

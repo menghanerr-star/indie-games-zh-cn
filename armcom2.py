@@ -41,6 +41,35 @@ def patch(source):
     source = source.replace('libtcod.console_print_ex(', 'display.print_ex(')
     source = source.replace('libtcod.console_print(', 'display.print(')
     source = source.replace('libtcod.RENDERER_OPENGL2', 'libtcod.RENDERER_SDL2')
+    # Crew nicknames and tank names entered by the player are literal.
+    for call in (
+        'print(con, 33, 13, player_tank_name)',
+        'print(con, x, y, campaign.player_unit.unit_name)',
+        'print(console, x, y+2, self.unit_name)',
+        'print(con, 33, 11, self.player_unit.unit_name)',
+        """print(crew_con, 0, y+1, '"' + position.crewman.nickname + '"')""",
+        """print(console, x, y+3, '"' + position.crewman.nickname + '"')""",
+        'print_ex(0, 45, 30, libtcod.BKGND_NONE, libtcod.CENTER, text)',
+    ):
+        source = rewrite(source, 'display.' + call, 'display.' + call[:-1] + ', literal=True)')
+    # The AMD 35 entry spells its model nickname differently in the original data.
+    source = rewrite(source, "if self.nick_name != '':",
+                     "model_name = self.nick_name or self.GetStat('nickname')\n\t\tif model_name:")
+    source = rewrite(source, 'libtcod.RIGHT, self.nick_name)', 'libtcod.RIGHT, model_name)')
+    # Each weapon has a separate status colour, so advance by its translated width.
+    for offset in ('x1', 'x2'):
+        source = rewrite(source, offset + ' += len(text)', offset + ' += len(translate(text))')
+    # Keep both armour values intact. The source uses T, U and H as local abbreviations.
+    start = source.index('def DisplayMyInfo(self, console, x, y, status=True):')
+    stop = source.index('\n\tdef ', start + 1)
+    card = source[start:stop]
+    for old, new in (("y+12, 'Armoured')", "y+12, 'Armour (front/side)')"),
+                     ("text = 'T'", "text = translate('Turret')"),
+                     ("text = 'U'", "text = translate('Upper Hull')"),
+                     ("text = 'H ' + armour", "text = translate('Hull') + ' ' + armour"),
+                     ('x+8, y+13,', 'x+10, y+13,')):
+        card = rewrite(card, old, new)
+    source = source[:start] + card + source[stop:]
     # A clear sky and the Delete key use the same English label.
     a = source.index('def DisplayWeatherInfo(console):')
     b = source.index('\ndef ', a + 1)
