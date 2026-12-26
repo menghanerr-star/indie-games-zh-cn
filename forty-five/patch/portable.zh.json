@@ -1,0 +1,120 @@
+{
+  "screen/gameComponents/TitleScreenController": {
+    "Start your Journey": "踏上旅程",
+    "Start your journey": "踏上旅程",
+    "Continue": "继续旅程",
+    "Are you sure you want to quit?": "确定要退出游戏吗？",
+    "Are you sure you want to abandon your run? You will loose all the progress you made and all bullets that haven't been saved yet.": "确定要放弃本局吗？\n本局进度和未保存的子弹将丢失。",
+    "Are you sure you want to reset the game? The game will behave as if it were freshly installed.": "确定要清空所有进度吗？\n游戏将恢复到初次安装时的状态。"
+  },
+  "game/GameController": {
+    "In this encounter, you will fight multiple enemies. You can choose which one to attack by clicking on the enemy.": "这次要对付好几个敌人。\n想先收拾谁，就点谁。",
+    "Ok": "知道了",
+    "Parry Bullet?": "要用子弹格挡吗？",
+    "Hand reached maximum of ": "手牌已达上限（",
+    " cards": "张）",
+    "Hard Maximum Card Number Reached": "手牌已满，无法再抽牌",
+    "You can't draw any more cards in this turn. After this turn, put all but ": "本回合不能再抽牌。回合结束后，只能保留",
+    "Maximum Card Number Reached": "已达手牌保留上限",
+    "After this turn, put all but ": "回合结束后，只能保留",
+    " cards at the bottom of your deck.": "张手牌，其余放回牌库底。"
+  },
+  "game/card/Effect": {
+    "Select Target Bullet": "选择目标子弹"
+  },
+  "game/card/Card": {
+    "entered in slot ": "装入位置：",
+    "most expensive bullet costs ": "弹巢内最高消耗：",
+    "$trait$+ PROTECTED (": "$trait$+ 护持 (",
+    " by ": "，来自",
+    "disintegration effect": "瓦解"
+  },
+  "game/enemy/EnemyBrain": {
+    "Damage": "攻击",
+    "This attack deals {damage} damage": "这次攻击造成{damage}点伤害。",
+    "Cover": "掩护",
+    "The enemy adds {cover} shield": "敌人获得{cover}点护盾。"
+  },
+  "game/enemy/PyroEnemyBrain": {
+    "Hot Potato": "烫手山芋",
+    "A [Scorching Bullet] is being put in your hand!": "一颗「灼热弹」落进了你的手牌！",
+    "Burning": "燃烧",
+    "You get Burning!": "你会陷入燃烧状态！",
+    "Inferno": "烈焰炼狱",
+    "You get Burning for the rest of the fight!": "你会一直燃烧，直到战斗结束！"
+  },
+  "game/enemy/WitchEnemyBrain": {
+    "Bewitched": "蛊惑",
+    "The player gets the Bewitched status effect!": "你会受到蛊惑！",
+    "The revolver rotates to the left!": "弹巢将向左转动！"
+  },
+  "map/detailMap/MapEvent": {
+    "Start": "开始"
+  },
+  "map/detailMap/AddMaxHPMapEvent": {
+    "Restoration Point": "休整点",
+    "You obtain higher Max HP.": "提高生命上限。"
+  },
+  "map/detailMap/ChooseCardMapEvent": {
+    "Ominous person": "神秘客",
+    "You get a card.": "获得一张牌。",
+    "You can choose one of ": "从",
+    " cards.": "张牌中选一张。"
+  },
+  "map/detailMap/EncounterMapEvent": {
+    "Encounter": "遭遇战",
+    "Fight!": "迎战！",
+    "Take on enemies and come out on top!": "放手一搏，击败眼前的敌人！",
+    "All enemies gone already!": "敌人已经被打跑了！"
+  },
+  "map/detailMap/EnterMapMapEvent": {
+    "Enter": "进入",
+    "Enter ": "前往",
+    "Have fun exploring ": "去探一探"
+  },
+  "map/detailMap/FinishTutorialMapEvent": {
+    "Exit": "出口",
+    "Start your Journey": "上路吧！"
+  },
+  "map/detailMap/HealOrMaxHPMapEvent": {
+    "Restoration Point": "休整点",
+    "You can choose to either heal yourself or obtain a higher Max HP.": "可以恢复生命值，也可以提高生命上限。"
+  },
+  "map/detailMap/NPCMapEvent": {
+    "Talk": "交谈",
+    "Talk with ": "找人聊聊："
+  },
+  "map/detailMap/ShopMapEvent": {
+    "Shop": "商店",
+    "Enter": "进入"
+  },
+  "map/events/chooseCard/ChooseCardScreenController": {
+    "Choose one Bullet": "挑一颗子弹",
+    "You get one Bullet": "获得一颗子弹"
+  },
+  "map/events/heals/HealOrMaxHPScreenController": {
+    "You are in a safe Area": "这里很安全。",
+    "next safe Point in: ": "距下一个安全点还有",
+    " events": "个事件。"
+  },
+  "map/statusbar/Backpack": {
+    "Name limit reached": "牌组名称过长",
+    "The name \"": "“",
+    "\", which you are trying to enter is too long!": "”太长了，换个短一点的名字吧。",
+    "Deck full": "牌组已满",
+    "The max deck size is 35. Since you already have 35 cards in your Deck, you can't add a new card.": "牌组已满（35/35）。要再加一张，得先移走一张。",
+    "Not enough cards": "牌数不足",
+    "The minimum deck size is 14. Since you only have ": "牌组至少需要14张牌。现在只有",
+    " cards in your Deck, you can't remove a card.": "张，不能再移走了。"
+  },
+  "map/statusbar/BackpackDragPayload": {
+    "Not enough cards": "牌数不足",
+    "The minimum decksize is 14. Since you only have ": "牌组至少需要14张牌。现在只有",
+    " cards in your Deck, you can't remove a card.": "张，不能再移走了。"
+  },
+  "map/statusbar/StatusbarWidget": {
+    "Road between ": "途中 ",
+    " and ": " 至 ",
+    "You are on a Road": "正在赶路"
+  }
+}
