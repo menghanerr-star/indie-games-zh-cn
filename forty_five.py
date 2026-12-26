@@ -1,7 +1,7 @@
 """Build a reversible .Forty-Five translation overlay. GPL-3.0."""
 from pathlib import Path
-from collections import Counter
 import argparse
+import hashlib
 import json
 import re
 import shutil
@@ -11,6 +11,30 @@ ROOT = Path(__file__).resolve().parent
 FONTS = ('red_wing_df', 'roadgeek_df', 'roadgeek_bmp', 'red_wing_bmp', 'card_character_bmp')
 MARKER = re.compile(r'\$(?:trigger|trait|keyword|status)\$|\$\d|§§[^§]+§§|slot\.\d|\{[a-zA-Z][^}]*\}')
 HAIR = '\u200a'
+RC_CARDS = '07d87768820af949a96919afc8a5fac3c5ae8a65a34d432dd41c33bacc6c6e58'
+PLURALS = {
+    '"{game.cardsInStack} card{game.cardsInStackPluralS} remaining in stack"':
+        '{game.cardsInStackPluralS}',
+    '"draw {game.remainingCardsToDraw} card{game.remainingCardsToDrawPluralS}"':
+        '{game.remainingCardsToDrawPluralS}',
+}
+
+
+def wrap_points(text):
+    # AdvancedTextParser only separates parts at whitespace, icons and effects.
+    # U+200A has a 1px advance in the generated atlases. Keep tags and numbers intact.
+    def parts(match):
+        run = match[0]
+        result = []
+        while len(run) > 5:
+            count = 4 if len(run) != 6 else 3
+            result.append(run[:count])
+            run = run[count:]
+        return HAIR.join(result + [run])
+    text = re.sub(r'(?<=”)——(?=[\u3400-\u9fff])', HAIR + '——', text)
+    text = re.sub(r'(?<=寄往)(?=塞勒姆|旧大陆)', HAIR, text)
+    text = re.sub(r'[\u3400-\u9fff]+', parts, text)
+    return re.sub(r'(?<=[，。；：、！？…])(?=[“「\u3400-\u9fff])', HAIR, text)
 
 
 def safe(root, rel):
@@ -24,13 +48,14 @@ def replace_fields(rel, source, mappings):
     changes = 0
     for key, new in mappings.items():
         field, old = key.split(': ', 1)
-        markers = Counter(MARKER.findall(old))
-        markers.pop('{game.cardsInStackPluralS}', None)
-        if markers != Counter(MARKER.findall(new)) or old.count('$') != new.count('$'):
+        markers = MARKER.findall(old)
+        if field == 'template' and old in PLURALS:
+            markers.remove(PLURALS[old])
+        if markers != MARKER.findall(new) or old.count('$') != new.count('$'):
             raise ValueError(f'{rel} 动态标记有变化，已停止：{key[:70]}')
         if field in {'description', 'flavourText', 'rawText', 'hoverText', 'text', 'template'}:
             # AdvancedTextParser splits only at whitespace. Preserve effect names and tags.
-            new = re.sub(r'([\u3400-\u9fff]{5})(?=[\u3400-\u9fff])', r'\1' + HAIR, new)
+            new = wrap_points(new)
         pattern = (r'(?m)^([ \t]*' + re.escape(field) + r':[ \t]*)'
                    + re.escape(old) + r'(?=[ \t]*(?:,|//|\r?$))')
         source, n = re.subn(pattern, lambda m: m[1] + new, source)
@@ -41,7 +66,10 @@ def replace_fields(rel, source, mappings):
 
 
 def translate(root):
-    data = json.loads((ROOT / 'forty-five.zh.json').read_text('utf8'))
+    base = safe(root, 'config/cards.onj').read_text('utf8')
+    early = hashlib.sha256(base.encode('utf8')).hexdigest() == RC_CARDS
+    table = 'forty-five.v1.zh.json' if early else 'forty-five.zh.json'
+    data = json.loads((ROOT / table).read_text('utf8'))
     result = {}
     total = 0
     chars = {HAIR}
@@ -61,6 +89,7 @@ def translate(root):
     for group, name in re.findall(r'\$(status|trait|keyword)\$(.*?)\$\1\$', result['config/cards.onj']):
         if (name, group) not in keys:
             raise ValueError('卡牌关键词缺少对应说明：' + name)
+    print('匹配配置：', 'GitHub v1.0 (rc240227)' if early else '公开源码 9ab0d85 对应字段')
     print(f'已核对 {len(result)} 个配置文件，{sum(map(len, data.values()))} 条译文，'
           f'共命中 {total} 处，{len(keys)} 个说明关键词。')
     return result, chars
@@ -121,10 +150,11 @@ def expand(root, out, name, chars):
         block = Image.new('RGBA', mask.size, 'white')
         block.putalpha(mask)
         canvas.paste(block, (x, y))
-        advance = 1 if c == HAIR else px + 1
-        yoff = base - round(px * .88) - pad
-        entries.append(f'char id={ord(c)} x={x} y={y} width={cell} height={cell} '
-                       f'xoffset={-pad} yoffset={yoff} xadvance={advance} page=0 chnl=0')
+        # LibGDX measures a part's last glyph by its width, even for invisible spaces.
+        extent, xoff, advance = (1, 0, 1) if c == HAIR else (cell, -pad, px + 1)
+        yoff = 0 if c == HAIR else base - round(px * .88) - pad
+        entries.append(f'char id={ord(c)} x={x} y={y} width={extent} height={extent} '
+                       f'xoffset={xoff} yoffset={yoff} xadvance={advance} page=0 chnl=0')
     source = re.sub(r'scale[WH]=\d+', lambda m: m[0][:7] + str(side), source)
     source = source.replace('unicode=0', 'unicode=1')
     source = re.sub(r'chars count=\d+', f'chars count={len(ids)+len(extra)}', source)
