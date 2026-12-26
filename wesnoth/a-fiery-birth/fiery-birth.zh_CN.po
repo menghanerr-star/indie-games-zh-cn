@@ -1,0 +1,1999 @@
+# Simplified Chinese translation of A Fiery Birth 2.0.1 for The Battle for Wesnoth.
+# Original campaign and English strings by Brian Rushton (Mathbrush) and refumee.
+# Source: https://addons.wesnoth.org/1.18/ (A_Fiery_Birth)
+# Modified 2026-12-26: new, unofficial Simplified Chinese catalogue.
+# Licensed under GNU GPL version 2. See COPYING.txt. No warranty.
+msgid ""
+msgstr ""
+"Project-Id-Version: A Fiery Birth 2.0.1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 16:36+0000\n"
+"PO-Revision-Date: 2026-12-26 16:41+0000\n"
+"Last-Translator: indie-games-zh-cn contributors\n"
+"Language-Team: Simplified Chinese\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: fiery-birth\n"
+
+#. [campaign]: id=Fiery_Birth
+#. [achievement_group]
+#: A_Fiery_Birth/_main.cfg:13
+#: A_Fiery_Birth/achievements.cfg:3
+msgid "A Fiery Birth"
+msgstr "烈火初啼"
+
+#. [campaign]: id=Fiery_Birth
+#: A_Fiery_Birth/_main.cfg:14
+msgid "AFB"
+msgstr "烈火"
+
+#. [campaign]: id=Fiery_Birth
+#: A_Fiery_Birth/_main.cfg:19
+msgid "Drake Burner"
+msgstr "龙人灼烧者"
+
+#. [campaign]: id=Fiery_Birth
+#: A_Fiery_Birth/_main.cfg:19
+msgid "Easy"
+msgstr "简单"
+
+#. [campaign]: id=Fiery_Birth
+#: A_Fiery_Birth/_main.cfg:20
+msgid "Fire Drake"
+msgstr "火焰龙战士"
+
+#. [campaign]: id=Fiery_Birth
+#: A_Fiery_Birth/_main.cfg:20
+msgid "Normal"
+msgstr "普通"
+
+# 菜单英文把 Inferno Drake 写成了 Drake Inferno。按兵种与图标统一。
+#. [campaign]: id=Fiery_Birth
+#: A_Fiery_Birth/_main.cfg:21
+msgid "Drake Inferno"
+msgstr "地狱龙战士"
+
+#. [campaign]: id=Fiery_Birth
+#: A_Fiery_Birth/_main.cfg:21
+msgid "Nightmare"
+msgstr "噩梦"
+
+#. [campaign]: id=Fiery_Birth
+#: A_Fiery_Birth/_main.cfg:22
+msgid ""
+"Explore the secret origins of the drakes.\n"
+"\n"
+msgstr ""
+"探寻龙人一族不为人知的起源。\n"
+"\n"
+
+#. [campaign]: id=Fiery_Birth
+#: A_Fiery_Birth/_main.cfg:24
+msgid "(Intermediate level, 9 scenarios.)"
+msgstr "（中等难度，共9幕）"
+
+#. [about]
+#: A_Fiery_Birth/_main.cfg:31
+msgid "Campaign Design"
+msgstr "战役设计"
+
+#. [about]
+#: A_Fiery_Birth/_main.cfg:40
+msgid "Miscellaneous"
+msgstr "其他"
+
+#. [entry]
+#: A_Fiery_Birth/_main.cfg:42
+msgid ""
+"Thanks to everyone who helped, including Eric Gallager and Chee!"
+msgstr "感谢 Eric Gallager、Chee 和所有伸出援手的朋友！"
+
+#. [about]
+#: A_Fiery_Birth/_main.cfg:46
+msgid "Japanese Translation"
+msgstr "日文翻译"
+
+#. [achievement]: id=afb_dragon
+#: A_Fiery_Birth/achievements.cfg:7
+msgid "Scenario 00: Roar of the Dragon"
+msgstr "序幕　龙吟"
+
+# 序幕跳过战斗不会触发成就，成就事件写在敌方首领的 last breath 分支。
+#. [achievement]: id=afb_dragon
+#: A_Fiery_Birth/achievements.cfg:8
+msgid "Play the Prologue."
+msgstr "亲自打赢序幕中的战斗。"
+
+#. [achievement]: id=afb_swamp
+#: A_Fiery_Birth/achievements.cfg:14
+msgid "Scenario 01: We need no Dragon"
+msgstr "第1幕　何须神龙"
+
+#. [achievement]: id=afb_swamp
+#: A_Fiery_Birth/achievements.cfg:15
+msgid "Get rid of all goblins before you defeat the leader."
+msgstr "击败地精首领前，先消灭其余所有地精。"
+
+#. [achievement]: id=afb_advancement
+#: A_Fiery_Birth/achievements.cfg:21
+msgid "Scenario 02: They grow so fast"
+msgstr "第2幕　转眼就长大了"
+
+#. [achievement]: id=afb_advancement
+#: A_Fiery_Birth/achievements.cfg:22
+msgid "Advance Menir to Inferno Drake in Something New."
+msgstr "在《破壳新生》中让梅尼尔升级为地狱龙战士。"
+
+#. [achievement]: id=afb_hunt
+#: A_Fiery_Birth/achievements.cfg:28
+msgid "Scenario 03: Huntin Season"
+msgstr "第3幕　狩猎时节"
+
+# 战役按猎获5头触发成就。简单、普通、噩梦难度下场上分别有7、6、5头。
+#. [achievement]: id=afb_hunt
+#: A_Fiery_Birth/achievements.cfg:29
+msgid "Hunt all Boars in Creatures of Fae."
+msgstr "在《林中仙灵》中猎获5头野猪。"
+
+#. [achievement]: id=afb_balance
+#: A_Fiery_Birth/achievements.cfg:35
+msgid "Scenario 04: The two towers"
+msgstr "第4幕　双塔奇兵"
+
+#. [achievement]: id=afb_balance
+#: A_Fiery_Birth/achievements.cfg:36
+msgid "Defeat Vojt and Lenor in the same turn in Hidden Towers."
+msgstr "在《深山双塔》的同一回合内击败沃伊特和莱诺尔。"
+
+#. [achievement]: id=afb_who
+#: A_Fiery_Birth/achievements.cfg:42
+msgid "Scenario 05: No one will be left behind"
+msgstr "第5幕　一个也不能少"
+
+#. [achievement]: id=afb_who
+#: A_Fiery_Birth/achievements.cfg:43
+msgid "Don't let any unit die in Tartarus."
+msgstr "在《冥狱》中取胜，且不损失任何己方单位。"
+
+#. [achievement]: id=afb_dune
+#: A_Fiery_Birth/achievements.cfg:49
+msgid "Scenario 06: The way of peace"
+msgstr "第6幕　以和为贵"
+
+#. [achievement]: id=afb_dune
+#: A_Fiery_Birth/achievements.cfg:50
+msgid "Don't defeat the Dunefolk leader in Alone Again."
+msgstr "在《再度流离》中抵达路口，且不击败沙丘游民首领。"
+
+#. [achievement]: id=adf_water
+#: A_Fiery_Birth/achievements.cfg:56
+msgid "Scenario 07: Sandwalkers"
+msgstr "第7幕　踏沙而行"
+
+# 脚本按我方龙人的 unit placed 事件计数，含归队和召回，范围大于征募。
+#. [achievement]: id=adf_water
+#: A_Fiery_Birth/achievements.cfg:57
+msgid "Don't recruit any Drakes in A Mighty Storm."
+msgstr "在《怒海狂澜》中取胜，不让任何龙人上场。"
+
+#. [achievement]: id=adf_final
+#: A_Fiery_Birth/achievements.cfg:63
+msgid "Scenario 08: Draconic diplomacy"
+msgstr "第8幕　龙人的外交术"
+
+#. [achievement]: id=adf_final
+#: A_Fiery_Birth/achievements.cfg:64
+msgid "Defeat all enemy leaders with Menir in Home At Last."
+msgstr "在《此地为家》中，由梅尼尔亲手击败三名敌方首领。"
+
+#. [scenario]: id=00_Prologue_The_Dragon
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:4
+msgid "Prologue-The Dragon"
+msgstr "序幕·火龙"
+
+# 日记里的 part human and part man 为原文重义，译文作“似人非人”。
+#. [part]
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:22
+msgid ""
+"Journal of Erazin, Mage of Light. 450 YW\n"
+"\t\t\t\n"
+"I have begun my journey, despite the mockery of my associates. I "
+"will not return to the Great Academy unless I return in triumph.\n"
+"\t\t\t\n"
+"For years now, we have heard tales of strange creatures, part human "
+"and part man, yet the rumours are wildly inconsistent. Do they "
+"truly spawn from living lava? Are their hatchlings forced to fight "
+"each other to earn the right to live? Or are these silly fables of "
+"false historians?\n"
+"\t\t\t\n"
+"I must find out for myself. I am journeying towards the north "
+"mountains, where sightings of these 'Drakes' have been most "
+"frequent. I will either meet with them, man to man, or die trying."
+msgstr ""
+"光明法师埃拉津手记　韦元450年\n"
+"\n"
+"同僚们尽管笑去吧。我到底还是上路了。此行若不能得胜而归，我就不再踏进大学院的大门。\n"
+"\n"
+"这些年来，我们时常听说有一种似人非人的怪物。有关它们的传闻却大相径庭。它们果真从翻涌的熔岩中诞生？刚破壳的幼崽非得自相残杀，"
+"赢了才配活下去？还是说，这些荒唐事全是冒牌史家编出来的？\n"
+"\n"
+"我非亲眼看看不可。此刻我正前往北方群山，人们最常在那里见到这些所谓的“龙人”。我要与他们面对面，堂堂正正地谈一谈。为此送命，也在所不惜。"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:32
+msgid ""
+"Success! I have encountered a tribe of Drakes, and have been "
+"admitted into their society. Their leader, Terrik, has been more "
+"than gracious. He laughed when I told him of the rumours, and "
+"offered to show me the truth of their civilization.\n"
+"\t\t\t\n"
+"Though their society is savage, their intelligence is perhaps the "
+"equal of ours. They are divided into castes, with warriors "
+"dominating the others. The lesser drakes spend much of their time "
+"in hunting (to satisfy their vast appetites) and metal work (for "
+"accoutrements of war and for beauty).\n"
+"\t\t\t\n"
+"I have asked Terrik if there is a caste like mine: scholars or "
+"historians, or anyone to write or sing the stories of his people. "
+"He thought for many minutes, and said that he would see whom he "
+"could find on the morrow."
+msgstr ""
+"成了！我遇到一支龙人部落，他们接纳了我。首领特里克待我格外殷勤。听我说起那些传闻，他哈哈大笑，主动提出带我见识龙人真正的生活。\n"
+"\n"
+"他们的风俗虽还野蛮，才智却未必在我们之下。龙人分属不同的阶层，武士凌驾于众人之上。地位较低的龙人大半时间都在狩猎和打铁。"
+"狩猎是为了填饱那惊人的胃口，打铁则既为置办武备，也为装点仪容。\n"
+"\n"
+"我问特里克，他们当中可有我这样的人，譬如学者、史家，或是什么人，能把族人的故事写下来，唱出来。他想了好半晌，才说等明天替我找找看。"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:39
+msgid ""
+"A surprise! They did indeed have a historian. I was shown into a "
+"back tunnel, where I was confronted with an ancient lizard-woman of "
+"small build. She was wingless, unlike the Drakes, with thin limbs "
+"and a hunched gate. A saurian! The rumours of an alliance between "
+"the two species seem to be true.\n"
+"\t\t\t\n"
+"This old woman, by the name of Zlela, told me the Drakes' story of "
+"their origin. Each tribe has its own story, she says. But the story "
+"of this tribe began, she said, a long, long time ago."
+msgstr ""
+"真没想到，他们还真有位史家！有人领我绕进后头的一条地道，迎面走来一位身形瘦小的老妇。她不像龙人那样生着双翼，四肢纤细，走起路来佝偻着背。"
+"竟是一位蜥蜴人！看来两族结盟的传闻倒是不假。\n"
+"\n"
+"老妇人名叫泽蕾拉。她给我讲起了龙人的来历。她说，每个部落都有自己的故事。至于这一支，还得从很久很久以前讲起。"
+
+#. [side]: type=Fire Dragon, id=Fire1
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:57
+msgid "Dragon"
+msgstr "巨龙"
+
+#. [side]: type=Elvish Lord, id=Acarion
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:83
+msgid "Hairy Folk"
+msgstr "长毛族"
+
+#. [side]: type=Elvish Lord, id=Acarion
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:88
+msgid "Acarion"
+msgstr "阿卡里昂"
+
+#. [objective]: condition=win
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:119
+msgid "Slay the Elvish leader."
+msgstr "杀死精灵首领"
+
+#. [objective]: condition=lose
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:123
+msgid "Death of the Fire Dragon"
+msgstr "火龙阵亡"
+
+#. [objective]: condition=lose
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:127
+msgid "Enemies reach the eggs"
+msgstr "敌军抵达龙蛋所在处"
+
+#. [objectives]
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:130
+msgid "The units in this scenario will not be recalled later on."
+msgstr "本幕中的单位在后续战斗中无法召回。"
+
+#. [message]: speaker=narrator
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:161
+msgid ""
+"In those days, a remnant of the age of wonders still lived: a fiery "
+"dragon that dwelt in the heart of a smoking mountain. All races and "
+"creatures for a hundred miles feared her. Many a time she was "
+"forced to defend her supremacy against upstart heroes or rival "
+"beasts."
+msgstr ""
+"奇迹时代早已过去，世间却还留着一头火龙，住在一座终年冒烟的山腹里。方圆百里，万物无不畏惧她。初出茅庐的英雄、不甘屈居其下的猛兽，"
+"一次次前来挑战。她也一次次守住了霸主之位。"
+
+#. [message]: speaker=narrator
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:167
+msgid ""
+"Even her own kind fought against her, for a rival dragon from the "
+"east came to battle. Their combat was the stuff of legends, "
+"scarring the earth and scorching the forests. He acknowledged his "
+"defeat and fled, but their battle was not fruitless. Soon the fire "
+"dragon had filled her nest with precious eggs."
+msgstr ""
+"就连同族也来挑战她。有一回，东方飞来一头雄龙。那一仗打得大地开裂，林木焦枯，后世传为传奇。雄龙俯首认输，远遁而去。"
+"那场交锋却另有一番结果。不久，火龙的巢里就满是珍贵的龙蛋了。"
+
+#. [message]: speaker=narrator
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:173
+msgid ""
+"News of her motherhood spread to her enemies, and they rejoiced, "
+"for the dragon had grown weak from her travail. One by one, they "
+"attacked, seeking to destroy both her and her brood. Goblins, "
+"elves, gryphon, mages, all tormented her, and she was forced to "
+"retreat to the depths of the earth."
+msgstr ""
+"听说她做了母亲，仇家们喜出望外。产卵耗尽了她的气力，正好趁虚而入，将母子一并除掉。地精、精灵、狮鹫、法师，一个接一个地来袭扰，"
+"直逼得她退入地底深处。"
+
+#. [message]: speaker=narrator
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:179
+msgid ""
+"But still for here there was no peace. Great spiders met her in the "
+"shadows of her home, ravenous and bold. She drove them off, but her "
+"wounds were great, and she had no cure for the venom that now crept "
+"towards her heart.\n"
+"\t\t\t\n"
+"Alas, it was then that a band of elves and mages, fearful of the "
+"dragon's brood, had entered the her lair to destroy her unhatched "
+"offspring."
+msgstr ""
+"可回到巢里也不得安宁。一群饿极了的巨蛛从暗处扑来，竟连她也不怕了。她赶走了巨蛛，自己却落下一身重伤。毒液正一点点逼近心口，她无药可救。\n"
+"\n"
+"唉，偏在这时，又有一队精灵和法师闯进巢穴。他们惧怕巨龙的后代，要赶在幼龙破壳前下手。"
+
+#. [message]: speaker=Acarion
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:186
+msgid ""
+"These disgusting caves--if the dragon doesn't kill us, the stench "
+"will. Let's finish this quickly."
+msgstr "这什么鬼洞穴，没被龙咬死也得先给熏死。赶紧完事吧。"
+
+#. [message]: speaker=narrator
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:192
+msgid ""
+"The dragon roared in fury at the intruders, but there was no "
+"strength in her voice. The poison was already weakening her."
+msgstr "火龙朝闯入者发出一声怒吼，吼声却已失了威势。剧毒正一点点夺去她的力量。"
+
+#. [message]: speaker=Acarion
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:197
+msgid ""
+"Ha! Look at those wounds! Looks like something's already got its "
+"claws in our dragon. This should be easy. Elves, destroy those "
+"eggs! One hundred gold goes to the elf that slays the dragon "
+"herself."
+msgstr "哈！瞧瞧那些伤口！看来有什么东西抢在咱们前头，先给了她几爪子。这下省事了。精灵们，砸了那些蛋！谁能宰了母龙，赏一百金币！"
+
+#. [message]: speaker=narrator
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:203
+msgid ""
+"This is an optional scenario that lets you try out using a Fire "
+"Dragon with its leadership ability. Units and gold do not carry "
+"over."
+msgstr "序幕的战斗可以跳过。你也可以亲自指挥火龙，试试她的“领导”能力。本幕的部队和金币都不会带入下一幕。"
+
+#. [option]
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:205
+msgid "Play the scenario as the dragon, with bat recruits."
+msgstr "指挥火龙，征募蝙蝠迎战。"
+
+#. [option]
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:208
+msgid "Skip the scenario and read a story summary instead."
+msgstr "跳过战斗，阅读剧情梗概。"
+
+#. [message]: speaker=narrator
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:213
+msgid ""
+"Despite her wounds, the Fire Dragon fought valiantly against the "
+"marauding elves. The weak tree-loving folk were massacred, with "
+"only a few living to tell the tale of the frightful dragon's might. "
+"But, alas, the dragon received many grievous wounds, and was not "
+"long for this world."
+msgstr ""
+"火龙带伤奋战，杀得前来劫掠的精灵溃不成军。这些与树为伴的纤弱生灵几乎全军覆没，只有寥寥几人活着回去，讲述巨龙的可怖威力。"
+"可叹火龙身上又添了好些重伤，已是命不久矣。"
+
+#. [event]
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:229
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:266
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:291
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:325
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:334
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:477
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:207
+msgid "This is the victory message."
+msgstr "我们胜利了。"
+
+#. [message]: speaker=Acarion
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:240
+msgid ""
+"You may have defeated us, beast, but your days are numbered! Your "
+"wounds will destroy you before nightfall!"
+msgstr "畜生，就算赢了我们，你也活不长了！伤成这样，你撑不到天黑！"
+
+#. [message]: speaker=Acarion
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:261
+msgid "We have defeated the beast! Destroy those eggs!"
+msgstr "那畜生倒下了！把蛋全砸了！"
+
+#. [message]: speaker=Acarion
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:278
+msgid "Good, good! Kill the wyrm's spawn!"
+msgstr "好，好！把那恶龙的崽子都杀了！"
+
+#. [message]: speaker=Acarion
+#: A_Fiery_Birth/scenarios/00_Prologue_The_Dragon.cfg:293
+msgid "Our reinforcements are coming! Nothing can stop us now!"
+msgstr "援军就要到了！这下谁也拦不住我们了！"
+
+#. [scenario]: id=01_Scaly_Friends
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:4
+msgid "Scaly Friends"
+msgstr "鳞甲之盟"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:17
+msgid ""
+"The historian of the Drakes continued with her story.\n"
+"\t\t\t\n"
+"After the battle, she said, the dragon was weaker than ever. "
+"Despite her best efforts, there would be no one to protect her "
+"eggs, and her children would be destroyed by those who hated their "
+"mother. \n"
+"\n"
+"And she was not alone in her suffering. A band of saurians, "
+"worshippers of hers, dwelt near her volcanic lair. Unaware of the "
+"difficulties the dragon faced within, the scaly folk faced problems "
+"of their own."
+msgstr ""
+"龙人的史家接着讲了下去。\n"
+"\n"
+"她说，那场恶战之后，火龙比以往任何时候都虚弱。她拼尽了全力，可一旦她倒下，谁来护着那窝蛋呢？恨她的人一定会杀了她的孩子。\n"
+"\n"
+"受难的还不止她一个。火山龙巢附近住着一群蜥蜴人，他们奉火龙为神。这群披鳞的信徒还不知道山腹里出了什么事，自己就先遇上了麻烦。"
+
+#. [side]: type=Saurian Soothsayer, id=Szel
+#. [side]: type=Fire Dragon, id=Fire1
+#. [side]: type=Drake Burner, id=Menir
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:34
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:89
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:50
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:43
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:48
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:45
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:72
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:49
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:35
+msgid "Scaly Folk"
+msgstr "披鳞族"
+
+#. [side]: type=Saurian Soothsayer, id=Szel
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:39
+msgid "Szel"
+msgstr "瑟尔"
+
+#. [side]: type=Goblin Rouser, id=Flit
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:68
+msgid "Goblins"
+msgstr "地精"
+
+#. [side]: type=Goblin Rouser, id=Flit
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:74
+msgid "Flit"
+msgstr "弗利特"
+
+#. [objective]: condition=win
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:120
+msgid "Keep Szel alive for 15 turns."
+msgstr "让瑟尔存活15个回合"
+
+#. [objective]: condition=win
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:124
+msgid "Alternate Objective: Defeat enemy leader."
+msgstr "或击败敌方首领"
+
+#. [objective]: condition=lose
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:128
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:175
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:145
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:150
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:254
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:39
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:110
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:145
+msgid "Death of Szel"
+msgstr "瑟尔阵亡"
+
+#. [object]
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:148
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:271
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:198
+msgid "New Recruits:"
+msgstr "新兵种"
+
+#. [object]
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:149
+msgid ""
+"\n"
+"Skirmishers are quick skirmishers that are strong in bad terrain "
+"like swamps, hills, or sand. Their multiple weak attacks make them "
+"consistent, but they are fragile. In this campaign, they can "
+"advance to both Ambushers and Spearthrowers.\n"
+"\n"
+"Augurs are the magic units of the faction, able to hit "
+"well-defended enemies and to provide healing."
+msgstr ""
+"\n"
+"蜥蜴人散兵行动敏捷，擅长在沼泽、丘陵和沙地等复杂地形作战。他们不耐打，单次伤害也低，好在攻击次数多，伤害较稳定。"
+"本战役中可升级为伏击士或长矛投掷者。\n"
+"\n"
+"蜥蜴人占卜师擅长魔法，可以为友军疗伤。即使敌人占据有利地形，占卜师的法术也很容易命中。"
+
+#. [message]: speaker=Flit
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:161
+msgid ""
+"Tribute is what we want, you disgusting lizards. Give us your gold, "
+"or face our spears!"
+msgstr "臭蜥蜴，咱们收贡来啦！交出金子，要不就尝尝咱们的长矛！"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:166
+msgid ""
+"Haha, you fool! Just wait until our goddess, the flame-filled "
+"Dragon, rises from her lair! Under her benevolent care, our lives "
+"remain safe! Our enemies fear and tremble before us! Our fame "
+"spreads throughout the land! Our—"
+msgstr ""
+"哈哈，蠢货！等我们的女神、那浑身烈焰的巨龙飞出巢穴，你就知道厉害了！蒙她慈爱庇佑，我们性命无虞！我们的仇敌望风而栗！我们的威名传遍四方！"
+"我们——"
+
+#. [message]: speaker=Fire1
+#. [message]: speaker=Szel
+#. [message]: speaker=Stonefield2
+#. [message]: speaker=Menir 
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:172
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:237
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:413
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:184
+msgid "..."
+msgstr "……"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:186
+msgid "Sewer pits and swamp garbage, this is a foul sight."
+msgstr "烂泥塘里见鬼了……怎么会这样！"
+
+#. [message]: speaker=Flit
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:191
+msgid ""
+"You always talked big, Szel. Chasing us out of these swamps, even "
+"when we're starving. Think you're so tough. Too bad your big friend "
+"is gone."
+msgstr "瑟尔，你这嘴就没输过。咱们都快饿死了，你还把咱们往沼泽外头赶，好大的威风啊。可惜喽，替你撑腰的大家伙没了。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:196
+msgid ""
+"Come, my saurians, we must flee. Without a dragon on our sides, we "
+"will surely fall before our foes. Unless..."
+msgstr "族人们，快，得逃了。没了巨龙相助，咱们万万敌不过他们。除非……"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:201
+msgid ""
+"The eggs! I know an old incantation that can hasten the birth of "
+"Saurian eggs. It may not work on these, but we can only try. Come, "
+"warriors! Gather the eggs!"
+msgstr "龙蛋！我会一道古咒，能让咱们蜥蜴人的蛋早些孵出来。用在龙蛋上未必灵，可总得试一试。快，勇士们，把龙蛋都抱来！"
+
+#. [message]: speaker=narrator
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:206
+msgid "The eggs were swiftly gathered in."
+msgstr "战士们很快就把龙蛋都抱了过来。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:212
+msgid "Toh, Gihn, Yat, Toh, Tai, Yang, Gwong, Loh..."
+msgstr "托，金，雅，托，泰，扬，光，洛……"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:218
+msgid ""
+"Excellent. The spell is cast, and I feel life in these eggs. If we "
+"can just fend off our foes long enough, we'll soon have all the "
+"reinforcements we could wish for. To arms, Saurians!"
+msgstr "好极了。咒语已经生效，我能感觉到蛋里有了动静。只要挡住敌人，多撑一会儿，要多少援军就有多少。拿起武器，蜥蜴人！"
+
+#. [message]: speaker=unit
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:230
+msgid "You miserable lizards!"
+msgstr "你们这帮该死的蜥蜴！"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:253
+msgid ""
+"Perhaps we were stronger than we thought. But we can't stay here "
+"with our dragon gone. Perhaps...perhaps there is something else we "
+"can try. Let's take a look at those eggs."
+msgstr "原来咱们比自己想的还要厉害些。不过巨龙已死，这里留不得了。也许……也许还有别的办法。走，去瞧瞧那些蛋。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:276
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:336
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:345
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:488
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:252
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:438
+msgid "We have perished!"
+msgstr "咱们完了！"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/01_Scaly_Friends.cfg:288
+msgid "They're hatching! They're hatching!"
+msgstr "要出壳了！要出壳了！"
+
+#. [scenario]: id=02_Something_New
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:4
+msgid "Something New"
+msgstr "破壳新生"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:18
+msgid ""
+"At last, the eggs hatched, and the goblins fled at the prospect of "
+"new foes.\n"
+"\n"
+"But the hatchlings were not like the dragon they had come from. "
+"Some were agile and sleek, while others were bulky and powerful. "
+"The saurian egg-hastening incantation had constrained their forms, "
+"rendering them smaller, weaker.\n"
+"\n"
+"And smarter."
+msgstr ""
+"龙蛋终于孵化了。地精见又来了新对手，拔腿就跑。\n"
+"\n"
+"可这些小家伙跟生下他们的巨龙并不相像。有的身形修长，轻捷灵活，有的敦实粗壮，力大无穷。蜥蜴人催生的咒语限制了他们的生长。与母亲相比，"
+"他们个头更小，力气也更弱。\n"
+"\n"
+"却也更加聪明。"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:26
+msgid ""
+"The strongest hatchling, Menir, proved himself both ambitious and "
+"charismatic. Like his fellow drakes (for thus Szel named them), he "
+"grew quickly, and in just a few years became the ruler of the band. "
+"The saurians, once the nurturers of the drakes, now turned to them "
+"for protection."
+msgstr ""
+"幼崽中最强壮的名叫梅尼尔。他雄心勃勃，又深得同伴的爱戴。瑟尔给这些孩子取了个名字，叫作“龙人”。和其他龙人一样，梅尼尔长得飞快，"
+"只过了几年便成了一族之长。当初抚育龙人的蜥蜴人，如今反过来要靠他们保护了。"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:30
+msgid "But Menir and the drakes would soon find themselves tested."
+msgstr "没过多久，梅尼尔和族人们便迎来了一场考验。"
+
+#. [side]: type=Drake Burner, id=Menir
+#. [unit]: type=Drake Burner, id=Menir
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:56
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:48
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:53
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:50
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:65
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:161
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:29
+msgid "Menir"
+msgstr "梅尼尔"
+
+#. [object]
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:63
+msgid "menir_charisma"
+msgstr "梅尼尔的领袖魅力"
+
+#. [object]
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:95
+msgid "menir_coloring"
+msgstr "梅尼尔的鳞色"
+
+#. [side]: type=Wraith, type=Spectre, id=Varanus
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:136
+msgid "Undead"
+msgstr "亡灵"
+
+#. [side]: type=Wraith, type=Spectre, id=Varanus
+#. [unit]: type=Wraith, type=Spectre, id=Varanus
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:146
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:330
+msgid "Varanus"
+msgstr "瓦拉努斯"
+
+#. [objective]: condition=win
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:167
+msgid "Advance units 4 times."
+msgstr "己方单位累计升级4次"
+
+#. [objective]: condition=lose
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:171
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:141
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:146
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:250
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:35
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:141
+msgid "Death of Menir"
+msgstr "梅尼尔阵亡"
+
+#. [note]
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:179
+msgid "Defeated Undead will respawn near their castle."
+msgstr "被击败的亡灵会在其城堡附近复生。"
+
+# 三种难度依次为4、3、2。原样保留 $|goldcounter，供 WML 延迟取值。
+#. [note]
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:183
+msgid ""
+"Each defeated Undead adds 4 gold to your starting gold in the next "
+"scenario: $|goldcounter gold carried over."
+msgstr "每击败一个亡灵，下一幕的初始金币便增加4枚。目前已攒下 $|goldcounter 枚。"
+
+#. [note]
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:188
+msgid ""
+"Each defeated Undead adds 3 gold to your starting gold in the next "
+"scenario: $|goldcounter gold carried over."
+msgstr "每击败一个亡灵，下一幕的初始金币便增加3枚。目前已攒下 $|goldcounter 枚。"
+
+#. [note]
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:193
+msgid ""
+"Each defeated Undead adds 2 gold to your starting gold in the next "
+"scenario: $|goldcounter gold carried over."
+msgstr "每击败一个亡灵，下一幕的初始金币便增加2枚。目前已攒下 $|goldcounter 枚。"
+
+#. [message]: speaker=Varanus
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:227
+msgid ""
+"Depart from here, scaled ones. Our masters have claimed this land "
+"for their own."
+msgstr "披鳞者，速速离去。我的主人们已将这片土地据为己有。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:232
+msgid ""
+"Szel, what are these strange creatures? They seem more like morning "
+"mist than men, all shadow and no substance. I'd love to see what "
+"would happen if I lit one on fire."
+msgstr "瑟尔，这些怪东西是什么？哪儿像个人，倒像清晨的雾，光有个影子，里头空空的。真想喷一口火，看看能不能点着。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:242
+msgid ""
+"What's wrong, old friend? We've defeated many invaders before. "
+"These do not seem particularly fearful."
+msgstr "怎么了，老朋友？来犯的敌人，我们打退过多少了。这一批瞧着也没多可怕啊。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:247
+msgid ""
+"Menir, I have heard rumours of great happenings abroad. Vast armies "
+"of the dead, conjured by wicked men, fight for power and glory, not "
+"caring who stands in their path. If the armies are coming to our "
+"land, then we are doomed."
+msgstr ""
+"梅尼尔，我听说外头出了大事。有些恶人召来铺天盖地的亡灵大军，争权夺利。谁挡了道，他们就从谁身上踏过去。这些大军要是开到咱们这儿来，"
+"咱们可就完了。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:252
+msgid ""
+"So we must abandon our homes? We can slaughter these apparitions "
+"where they stand!"
+msgstr "就这样丢下家园？我现在就能让这群鬼影一个也走不了！"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:257
+msgid ""
+"They are but a vanguard for a far greater force. We must retreat. "
+"But worry not, child, for we will use them for our benefit. I have "
+"not attained the wisdom of my ancestors, but my divinations bear "
+"fruit from time to time. They tell me that you must be far stronger "
+"than you are now to face the foes that will come. We will not leave "
+"until you have proven your worth in battle."
+msgstr ""
+"他们只是先锋，后头还有千军万马。咱们得撤。不过别急，孩子，临走前这群家伙倒能帮咱们一个忙。我的智慧比不上先祖，偶尔占上一卦，"
+"倒也有灵验的时候。卦象告诉我，要迎战往后的强敌，你还得比现在强得多。先在战场上让我看看你的本事，咱们再走。"
+
+#. [object]
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:272
+msgid ""
+"\n"
+"Burners are powerful and expensive units with high mobility and "
+"damage but low defense and resistances. Your leader, Menir, may "
+"advance to the Armageddon Drake advancement at level 4.\n"
+"\n"
+"Gliders are quick scouts with niche attack abilities. Their "
+"markmanship can make entrenched enemies easier to hit, and their "
+"crushing slam attacks can be helpful against skeletons and other "
+"fragile enemies, but they are weaker than most other units in the "
+"faction."
+msgstr ""
+"\n"
+"龙人灼烧者征募费用高，机动性强，伤害高，但防御和抗性较低。你的首领梅尼尔可以一路升级为4级的末日龙战士。\n"
+"\n"
+"龙人滑翔者是行动迅速的斥候。论实力，他们不及同阵营的大多数兵种，却有两招绝活。“精准”能帮他们击中据险而守的敌人，"
+"“猛击”的冲击伤害则克制骷髅等不耐重击的敌人。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:284
+msgid ""
+"Be careful in your early battles, Menir! You're too big to dodge "
+"many enemey attacks, but you have the advantage of speed and power."
+msgstr "头几仗千万小心，梅尼尔！你个头太大，很难躲开敌人的攻击。好在你比他们快，力气也比他们大。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:301
+msgid "Szel! I can't be ruler of the Drakes without you!"
+msgstr "瑟尔！没了你，我还怎么当龙人的首领！"
+
+#. [message]: speaker=Varanus
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:317
+msgid "Did you truly think it would be so simple?"
+msgstr "你真以为有这么容易？"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:399
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:352
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:361
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:517
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:268
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:454
+msgid "Just like mother..."
+msgstr "和母亲一样……"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:427
+msgid "So this is the power you mentioned, Szel. Impressive."
+msgstr "瑟尔，原来这就是你说的力量。好厉害！"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:440
+msgid "Enough! Leave these pale warriors, and let us depart."
+msgstr "够了！别再管那些惨白的战士了，咱们走。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/02_Something_New.cfg:474
+msgid "These undead will never stop coming."
+msgstr "这些亡灵永远也杀不完。"
+
+#. [scenario]: id=03_Creatures_Of_Fae
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:4
+msgid "Creatures of Fae"
+msgstr "林中仙灵"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:18
+msgid ""
+"The drakes and saurians travelled across the land, passing caravans "
+"of humans, elves and dwarves, all fleeing the great war between the "
+"rulers of the dead.\n"
+"\t\t\t\n"
+"The humans and elves feared the unfamiliar forms of the drakes, but "
+"the dwarves were delighted with their fiery breath. (This was in "
+"the old days, before the drakes and dwarves parted ways.) Menir "
+"allowed their smiths and sages to study them, while the dwarves "
+"taught them the way of metal and iron-craft."
+msgstr ""
+"龙人和蜥蜴人一路远行，沿途遇见一队队人类、精灵和矮人的车马。他们都在逃难，躲避亡灵之主们掀起的大战。\n"
+"\n"
+"人类和精灵见龙人形貌奇异，心生畏惧。矮人倒是一见他们能喷火便乐开了花。那还是很久以前的事了，那时龙人和矮人还没分道扬镳。"
+"梅尼尔允许矮人的铁匠和贤者研究龙人，矮人则教会了他们冶金铸铁的手艺。"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:24
+msgid ""
+"With new weapons and armor, the drakes were easily able to fend off "
+"the fringes of the undead armies. Eschewing farms and settlements, "
+"they hunted game, following herds across the plains. As the war "
+"continued, though, the animals dwindled. Soon the only animals left "
+"were those in the forests of the elves."
+msgstr ""
+"有了新武器和铠甲，龙人轻易便能击退亡灵大军的零散部队。他们绕开农田和村镇，追着兽群在平原上行猎。可仗打得越久，猎物就越少。到后来，"
+"只有精灵的森林里还有野兽出没。"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:28
+msgid ""
+"Menir sent messengers to the elves, asking for permission to hunt, "
+"but the messengers were only met with arrows and insults. Refusing "
+"to let his people starve, Menir set up hunting camps to to find "
+"creatures and preserve their meat for the days ahead. When the "
+"elves learned of this, they were furious."
+msgstr ""
+"梅尼尔遣使去见精灵，请求入林打猎，迎接使者的却只有箭矢和辱骂。梅尼尔不肯眼看族人挨饿，便扎下狩猎营地，派人搜寻猎物，"
+"制成肉干留待日后食用。精灵得知此事，勃然大怒。"
+
+#. [side]: type=Elvish Druid, type=Elvish Shyde, id=Nevis
+#. [side]: type=Elvish Sorceress, type=Elvish Enchantress, id=Kitt
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:69
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:107
+msgid "Elves"
+msgstr "精灵"
+
+#. [side]: type=Elvish Druid, type=Elvish Shyde, id=Nevis
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:78
+msgid "Nevis"
+msgstr "奈薇丝"
+
+#. [side]: type=Elvish Sorceress, type=Elvish Enchantress, id=Kitt
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:116
+msgid "Kitt"
+msgstr "琪特"
+
+#. [objective]: condition=win
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:133
+msgid "Kill all 5 boar."
+msgstr "猎获5头野猪（小猪也计入）"
+
+#. [objective]: condition=win
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:137
+msgid "Alternative Objective: Defeat both enemy leaders."
+msgstr "或击败两名敌方首领"
+
+#. [object]
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:199
+msgid ""
+"\n"
+"Fighters are balanced units with high melee damage and decent "
+"ranged attacks. Their high movement helps them outmaneuver their "
+"opponents.\n"
+"\n"
+"Clashers are tough melee-only units without the weakness to pierce "
+"that other drakes have. Their first-strike ability makes them a "
+"good defense against horsemen."
+msgstr ""
+"\n"
+"龙人战士攻守均衡，近战伤害高，远程攻击也不弱。他们移动力高，便于迂回包抄。\n"
+"\n"
+"龙人冲击者只能近战，十分耐打，也不像其他龙人那样惧怕穿刺伤害。他们的“先制”特技尤其适合抵挡骑兵。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:215
+msgid ""
+"Szel, how's the jerky coming along? Will we have enough for the "
+"winter?"
+msgstr "瑟尔，肉干做得怎么样了？够不够咱们过冬？"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:220
+msgid "We'll need at least five more of those large boar to be safe."
+msgstr "稳妥起见，至少还得再猎五头那样的大野猪。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:225
+msgid "Five? That's quite easy. I could hunt them myself."
+msgstr "五头？这还不容易。我一个人就能办到。"
+
+#. [message]: speaker=Nevis
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:230
+msgid ""
+"Do you see, Kitt? These poaching lizards have desecrated the forest."
+msgstr "琪特，你看见了吗？这群偷猎的蜥蜴玷污了森林。"
+
+#. [message]: speaker=Kitt
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:235
+msgid ""
+"Who could miss them, Nevis, thundering through the woods like "
+"mammoths."
+msgstr "奈薇丝，他们在林子里横冲直撞，动静跟猛犸象一样大，谁能看不见？"
+
+#. [message]: speaker=Nevis
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:240
+msgid "We will quench their fire, Kitt."
+msgstr "琪特，我们得把他们的火熄了。"
+
+#. [message]: speaker=Kitt
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:245
+msgid "They cannot be allowed to live and multiply, Nevis."
+msgstr "奈薇丝，绝不能让他们活着繁衍下去。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:250
+msgid ""
+"You can not deny us the right to exist, witch women!  We only "
+"desire to take what we need to survive. Did you not receive our "
+"missives?"
+msgstr "你们这两个巫婆，凭什么不许我们活命！我们只求猎些果腹的食物。我们送来的信，你们没收到吗？"
+
+#. [message]: speaker=Kitt
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:255
+msgid ""
+"If a flea could speak and beg, would you let it feed on your dog? "
+"No. You are parasites on nature. The world will be better with your "
+"death."
+msgstr "要是跳蚤也会开口求人，你就肯让它吸你家狗的血吗？当然不肯。你们就是吸食大自然血液的寄生虫。这世上少了你们，只会更好。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:260
+msgid "Then war it is. Your blood will water this ground!"
+msgstr "那就开战吧！用你们的血来浇灌这片土地！"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:274
+msgid ""
+"The dead roam the fields and the elves haunt the woods. It seems we "
+"cannot escape our enemies. If we cannot live, then we should die "
+"fighting, and burn these forests to the ground!"
+msgstr "原野上游荡着亡灵，树林里又有精灵出没。走到哪里都有敌人。既然不让我们活，那就拼死一战，把这些林子烧个干净！"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:279
+msgid ""
+"Menir, if it was just my old bones that we would lose, I would "
+"fight, but your life is precious to me.  Before we lose all hope, "
+"let us travel just one more time, far from here. If we find a home, "
+"then we will live. If not, then I am happy to die by your side."
+msgstr ""
+"梅尼尔，若赔上的只是我这把老骨头，我就陪你打。可你的命，我舍不得。趁着还有一线希望，咱们再走一趟，就一趟，走得远远的。找到了安身之处，"
+"咱们就好好活下去。找不到，我也甘愿陪你死在一处。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:284
+msgid "Very well, Szel. Let us leave here."
+msgstr "好吧，瑟尔。咱们走。"
+
+#. [message]: speaker=Nevis
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:296
+msgid "Sister! You will be avenged."
+msgstr "琪特！我的好姐妹，我一定替你报仇。"
+
+#. [message]: speaker=Kitt
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:313
+msgid ""
+"You have doomed yourselves. Our people will avenge us to the very "
+"last elf!"
+msgstr "你们这是自取灭亡。哪怕只剩下最后一个精灵，族人们也会为我们报仇！"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:379
+msgid "Good, good, we'll need plenty of meat."
+msgstr "好，好！咱们可得多备些肉。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:392
+msgid ""
+"Enough! It is enough. Come Menir, let us leave these unwelcoming "
+"lands behind."
+msgstr "够了！这些就够了。来，梅尼尔，这里不欢迎咱们，咱们走。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/03_Creatures_Of_Fae.cfg:412
+msgid "We will perish from hunger, Menir!"
+msgstr "梅尼尔，咱们要活活饿死了！"
+
+#. [scenario]: id=04_Hidden_Towers
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:4
+msgid "Hidden Towers"
+msgstr "深山双塔"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:21
+msgid ""
+"Tired of the wars of the undead, hounded by the elves, hungry for "
+"both food and freedom, the Drakes set out to known lands. They "
+"travelled over trackless wastes, through tunnels deep, to lands "
+"unknown."
+msgstr ""
+"龙人厌倦了亡灵的战火，又被精灵一路追赶。他们渴望饱餐一顿，也渴望自由。起初，他们还朝着熟悉的地方走。后来越过荒无人迹的旷野，"
+"穿过幽深的地道，眼前已是一片陌生的天地。"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:25
+msgid ""
+"They came to a land with wide mountain ranges framing fertile "
+"fields with abundant wildlife, including the free-wheeling griffons."
+" Joy filled their hearts, and for two days they feasted.\n"
+"\t\t\t\n"
+"But then, as must happen, the wheel of life turned, and they found "
+"themselves in trouble. The land was not left fallow for nothing.\n"
+"\t\t\t\n"
+"For in the foothills of the great mountains stood two towers filled "
+"with human sorcerors. Shunned by both the light and the dark, they "
+"were studying an unholy mixture of arcane and necromantic magic. "
+"They had hired mercenaries, tamed many of the griffons, and "
+"secluded themselves from the world."
+msgstr ""
+"群山绵延，环抱着一片沃野。四下里尽是飞禽走兽，还有狮鹫在空中自在盘旋。龙人欢天喜地，接连饱餐了两日。\n"
+"\n"
+"可世事总有转折。好端端的一片沃土，怎么会无人耕种？他们很快便尝到了苦头。\n"
+"\n"
+"大山脚下耸立着两座高塔，塔里住满了人类法师。他们遭光明与黑暗两派共同排斥，正潜心钻研一门将奥术与死灵术混为一体的邪法。他们雇了佣兵，"
+"驯服了许多狮鹫，从此与世隔绝。"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:33
+msgid ""
+"The Drakes knew nothing of this, until their third day in the "
+"magicians' realm. That was the day they came upon the two towers."
+msgstr "龙人对此一无所知。直到踏入法师领地的第三天，他们撞见了那两座高塔。"
+
+#. [side]: type=White Mage, type=Mage of Light, id=Vojt
+#. [side]: type=Dark Sorcerer, type=Necromancer, id=Lenor
+#. [side]: type=Necromancer, type=Lich, type=Ancient Lich, id=Mal_Shikan
+#. [side]: type=Silver Mage, type=Elder Mage, id=Mannis
+#. [side]: type=Dwarvish Runemaster, type=Dwarvish Arcanister, id=Thurlen
+#. [side]: type=Elder Mage, type=Great Mage, id=Crasich
+#. [side]: type=Ancient Lich, type=Lich, id=Mal_Ufer
+#. [side]: type=Deathblade, type=Death Knight, type=Skeletal Dragon, id=Stonefield2
+#. [side]: type=Great Troll, type=Yeti, id=Hak_Long
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:75
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:112
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:60
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:91
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:116
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:141
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:165
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:191
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:220
+msgid "Mages"
+msgstr "法师"
+
+#. [side]: type=White Mage, type=Mage of Light, id=Vojt
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:84
+msgid "Vojt"
+msgstr "沃伊特"
+
+#. [side]: type=Dark Sorcerer, type=Necromancer, id=Lenor
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:121
+msgid "Lenor"
+msgstr "莱诺尔"
+
+#. [objective]: condition=win
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:142
+msgid "Slay the enemy leaders"
+msgstr "杀死两名敌方首领"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:176
+msgid "This valley is as dark as a moonless night under a rainstorm."
+msgstr "这山谷里真黑，像极了雷雨交加又不见月亮的夜晚。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:181
+msgid "Something smells wrong in these mountains."
+msgstr "这山里的气味不对劲。"
+
+#. [message]: speaker=Lenor
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:204
+msgid ""
+"Interesting. I have seen nothing like this before. What strange "
+"beasts."
+msgstr "有意思。我从没见过这样的东西。多奇特的野兽。"
+
+#. [message]: speaker=Vojt
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:208
+msgid ""
+"They hold weapons, use clothing. Almost as if they think they are "
+"people."
+msgstr "手持兵器，还知道穿衣。倒像是真把自己当人了。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:212
+msgid ""
+"We are the children of fire, Drakes born in distant lands, with our "
+"Saurian mentors and allies. We come peacefully, and seek for "
+"nothing but food and shelter, for which we can barter or pay. Do "
+"you own these lands?"
+msgstr ""
+"我们是火焰之子，生于远方的龙人。与我们同行的蜥蜴人是我们的老师，也是盟友。我们无意动武，只求些食物和落脚的地方。可以拿东西换，"
+"也可以付钱。这是二位的领地吗？"
+
+#. [message]: speaker=Lenor
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:216
+msgid ""
+"Fascinating. His vocal capacities are quite complex for reptilian "
+"facial structure."
+msgstr "妙极了。长着一张爬虫的脸，居然能发出这么复杂的音来。"
+
+#. [message]: speaker=Vojt
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:220
+msgid "Some kind of convergent evolution? Let's examine the tongue."
+msgstr "某种趋同演化？来，看看它的舌头。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:224
+msgid ""
+"You will examine nothing! Trade with us, or demand that we go, but "
+"do not lay a hand on me or my people!"
+msgstr "什么也不许看！要么和我们做买卖，要么让我们走。敢动我和我的族人一根指头试试！"
+
+#. [message]: speaker=Lenor
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:228
+msgid ""
+"Hmm, they seem temperamental. Ah, well. Kill the leader. Save the "
+"rest for our experiments."
+msgstr "唔，脾气似乎不大好。也罢，杀了领头的。其余的留着做实验。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:254
+msgid ""
+"These mages are as nothing before us. Why did they act as if we are "
+"nothing?"
+msgstr "这些法师在我们面前根本不值一提。他们怎么倒觉得不值一提的是我们呢？"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:258
+msgid ""
+"Beware of pride, Menir. Your mother was overconfident before her "
+"demise, and so were these wizards here. Let us do the best we can, "
+"and let time tell what it will tell."
+msgstr ""
+"当心，梅尼尔，别让傲气蒙了眼。你母亲当年也以为自己胜券在握，眼前这两位法师又何尝不是。咱们尽力而为吧，余下的事，日子久了自会见分晓。"
+
+#. [message]: speaker=Vojt
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:275
+msgid ""
+"How could the light betray me so? Disgusting beasts, may you never "
+"find peace."
+msgstr "光明怎会如此背弃我？可憎的畜生，愿你们永无宁日！"
+
+#. [message]: speaker=Lenor
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:302
+msgid ""
+"This is a temporary end. I will arise again. I will live on until "
+"your people are bones, and I will raise them to dance for my "
+"pleasure."
+msgstr "这还没完。我还会站起来的。等你们全族化作白骨，我依然活着。到时候，我会叫那些骨头爬起来，跳舞给我取乐。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/04_Hidden_Towers.cfg:374
+msgid "These mages will never stop coming."
+msgstr "这些法师永远也杀不完。"
+
+#. [scenario]: id=05_Tartarus
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:4
+msgid "Tartarus"
+msgstr "冥狱"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:21
+msgid ""
+"With the mages gone and their servants scattered, the Drakes took "
+"command of the land. But something was amiss; the game-filled "
+"forests they had previously enjoyed now grew gaunt and bare. The "
+"fields blackened, cursed by some unknown power."
+msgstr ""
+"法师已死，仆从四散，这片土地归龙人所有了。可事情有些不对。前些日子还满是猎物的林子，如今只剩下一片枯枝。田野也黑了，仿佛受了什么诅咒。"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:26
+msgid ""
+"With Menir's help, the Saurian Szel searched the books of the "
+"ruined towers. It detailed the construction of an elaborate prison "
+"for powerful creatures, high in the mountains. These creatures, who "
+"once haunted these regions, had been contained for study by the "
+"zealous researchers. Without their magic to sustain the barriers, "
+"the prison had begun to fail, and dark curses were flowing from the "
+"unholy peak."
+msgstr ""
+"梅尼尔陪着蜥蜴人瑟尔，在双塔的废墟里翻检藏书。他们找到了一份详尽的记载，讲的是如何在群山之巅建起一座机关重重的牢狱。"
+"那些曾在这一带出没的强大生灵，都被醉心钻研的法师抓了去，囚在里面供他们研究。如今没有法师施法维持屏障，牢狱开始崩塌。"
+"一道道恶咒正从那座邪气弥漫的山峰上倾泻而下。"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:30
+msgid ""
+"Determined to contain this evil before it destroyed their new-found "
+"home, the Drakes took to battle."
+msgstr "好不容易才找到的家园，岂能就此毁去？龙人决心趁祸患尚可收拾之时出兵迎战。"
+
+#. [side]: type=Necromancer, type=Lich, type=Ancient Lich, id=Mal_Shikan
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:73
+msgid "Mal Shikan"
+msgstr "玛尔·希坎"
+
+#. [side]: type=Silver Mage, type=Elder Mage, id=Mannis
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:100
+msgid "Mannis"
+msgstr "曼尼斯"
+
+#. [side]: type=Dwarvish Runemaster, type=Dwarvish Arcanister, id=Thurlen
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:125
+msgid "Thurlen"
+msgstr "瑟伦"
+
+#. [side]: type=Elder Mage, type=Great Mage, id=Crasich
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:150
+msgid "Crasich"
+msgstr "克拉西奇"
+
+#. [side]: type=Ancient Lich, type=Lich, id=Mal_Ufer
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:175
+msgid "Mal Ufer"
+msgstr "玛尔·乌弗"
+
+#. [side]: type=Deathblade, type=Death Knight, type=Skeletal Dragon, id=Stonefield2
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:204
+msgid "Stonefield"
+msgstr "斯通菲尔德"
+
+#. [side]: type=Great Troll, type=Yeti, id=Hak_Long
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:229
+msgid "Hak Long"
+msgstr "哈克隆"
+
+#. [objective]: condition=win
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:246
+msgid "Defeat all magical prisoners."
+msgstr "击败所有被魔法囚禁的敌人"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:282
+msgid "It is cold here, Szel."
+msgstr "瑟尔，这里真冷。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:287
+msgid ""
+"And these peaks are far apart. I fear that I can go no further. "
+"Only those who fly can move on from here."
+msgstr "山头之间隔得太远，我怕是过不去了。再往前，得有一双翅膀才行。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:291
+msgid "Will you go back down?"
+msgstr "那你要下山去吗？"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:296
+msgid ""
+"I will watch from the sides. Return to me if you are injured. And "
+"good luck."
+msgstr "我就在一旁看着。受了伤，记得回来找我。祝你好运。"
+
+#. [message]: speaker=narrator
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:302
+msgid ""
+"This scenario was originally intended to be fought with only flying "
+"units, and features disconnected islands. You may play it as "
+"originally intended, or add bridges between islands. These bridges "
+"will also make it easier for the powerful enemies to swarm you."
+msgstr ""
+"本幕原本只让飞行单位出战，各座山峰犹如孤岛，互不相通。你可以照原样迎战，也可以在峰间架桥，让全军参战。不过有了桥，强敌也更容易一拥而上。"
+
+#. [option]
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:304
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:153
+msgid "Play the scenario as originally intended."
+msgstr "按原有规则迎战。"
+
+#. [option]
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:307
+msgid "Add bridges so all units can fight."
+msgstr "架起桥梁，让全军参战。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:311
+msgid ""
+"Wait. I believe there is an enchantment at work here Let me see... "
+"Aha!"
+msgstr "等等。这里好像施了什么法术。让我瞧瞧……有了！"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:322
+msgid ""
+"These bridges were hidden from our view! Now we will be able to "
+"join you in your fight."
+msgstr "原来桥就在这儿，叫人用法术遮住了！这下咱们能和你并肩作战了。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:328
+msgid "Incredible!"
+msgstr "真有你的！"
+
+#. [message]: speaker=Mal_Shikan
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:344
+msgid ""
+"So those idiot mages have been defeated. Foolish, mortal cowards. "
+"You'll suffer the consequences of their actions."
+msgstr "原来那群蠢法师已经败了。愚昧又胆怯的凡人。他们造的孽，就由你们来偿吧。"
+
+#. [message]: speaker=Mannis
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:356
+msgid ""
+"Finally! I sense someone who is not undead. Listen, you must get me "
+"out of here."
+msgstr "终于！我总算感到一丝活人的气息了。听着，你们一定要救我出去。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:361
+msgid ""
+"Well met, wanderer. We would be pleased to off you our protection."
+msgstr "幸会，旅人。我们很乐意护你周全。"
+
+#. [message]: speaker=Mannis
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:366
+msgid ""
+"Very well, you-- What are you? You're not humans! You're some kind "
+"of deformed monsters! You disgusting freaks--I suppose you finally "
+"defeated the mages. Stay back, or I'll slay you all!"
+msgstr ""
+"很好，你们——你们是什么东西？你们不是人！是些长畸了的怪物！你们这群恶心的怪胎——想必是你们终于打败了那些法师。退后，"
+"否则我把你们全杀光！"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:371
+msgid ""
+"I am sorry. Sorry that you are filled with hatred. And sorry that I "
+"cannot let you live after threatening my people!"
+msgstr "真遗憾。遗憾你心里满是仇恨。更遗憾的是，你既然出言威胁我的族人，我就不能留你活命了！"
+
+#. [message]: speaker=Thurlen
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:383
+msgid ""
+"Ach, what's this? A flock of wee dragons? I've faced far worse than "
+"the likes of ye. Come nae closer, or you'll feel my hammer!"
+msgstr "嚯，来的是啥？一窝小龙崽子？比你们凶得多的家伙，俺都斗过。再往前一步，就叫你们尝尝俺这柄锤子！"
+
+#. [message]: speaker=Crasich
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:395
+msgid ""
+"So it comes to this. Imprisoned in my own trap, betrayed by the Two "
+"Towers, and condemned to listen to that horrible dwarf for decades. "
+"And now am I to be murdered by a band of vicious, mindless lizards."
+msgstr ""
+"我竟落到这步田地。先是遭双塔背叛，困在自己设的陷阱里，又被迫听那讨厌的矮人聒噪了几十年。如今竟要死在一群凶残又没脑子的蜥蜴手上。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:400
+msgid "Is everyone here as arrogant as you? You deserve your fate."
+msgstr "这地方的人个个都跟你一样傲慢吗？你落得这般下场，真是活该。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:418
+msgid "It can't be...who would have done this?"
+msgstr "不可能……是谁干的？"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:422
+msgid "Mother? No...something else. Older. This is disgusting."
+msgstr "母亲？不……不是她。这一头更古老。真叫人作呕。"
+
+#. [message]: speaker=Stonefield2
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:428
+msgid "Fresh meat. Warm blood."
+msgstr "鲜肉。热血。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:437
+msgid "It is done."
+msgstr "结束了。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:441
+msgid ""
+"There can be nothing left. We have cleansed this realm from the "
+"curse of these mountains."
+msgstr "这下该一个也不剩了。山里的诅咒，已经让我们清除干净了。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:445
+msgid "Perhaps."
+msgstr "但愿如此。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:449
+msgid "Szel?"
+msgstr "瑟尔？"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:453
+msgid "I am uneasy. Let us return below."
+msgstr "我心里不踏实。咱们下山去吧。"
+
+#. [message]: speaker=Mal_Ufer
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:533
+msgid ""
+"Hmm? What's this? Another interruption to my experiments? Come "
+"another day, little gnats. Unless you wish to taste the beauty of "
+"everlasting life. Your bodies could provide boundless energy."
+msgstr ""
+"嗯？怎么回事？又来打搅我做实验？改日再来吧，小飞虫们。除非你们想尝尝永生的美妙滋味。你们这几副躯壳，倒能给我提供无穷无尽的能量。"
+
+#. [message]: speaker=Hak_Long
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:545
+msgid "Gralg! Aghh!"
+msgstr "嘎嗷！啊——！"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:550
+msgid "A long imprisonment has driven this creature mad."
+msgstr "这家伙被关了太久，已经疯了。"
+
+#. [unit]: type=Fire Dragon, id=Shaxal
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:562
+msgid "Shaxal"
+msgstr "沙克萨尔"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:571
+msgid ""
+"I smell something incredibly foul on the wind...I fear that they "
+"have enslaved one of our kind."
+msgstr "风里有股难闻极了的气味……恐怕有一位同族落到了他们手里，任他们驱使。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/05_Tartarus.cfg:582
+msgid ""
+"The chill air is overcoming us. We have been here too long; there "
+"is something foul in this cold."
+msgstr "咱们在这儿待得太久，快冻得撑不住了。这寒气里有股邪劲。"
+
+#. [scenario]: id=06_Alone_Again
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:4
+msgid "Alone Again"
+msgstr "再度流离"
+
+#. [objective]: condition=win
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:27
+msgid "Menir reaches the crossroads to the northeast."
+msgstr "让梅尼尔抵达东北方的十字路口"
+
+#. [objective]: condition=win
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:31
+msgid "Alternate Objective: Defeat the Dunefolk leader"
+msgstr "或击败沙丘游民的首领"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:54
+msgid ""
+"The Drakes returned to the valleys below, only to find that they "
+"had become entirely barren and wasted. Szel explained his theory, "
+"that the magic of the two towers had been used to prop up the "
+"fragile health of the valleys and, without it, the land returned to "
+"the dry desert of the regions nearby.\n"
+"\t\t\t\n"
+"Once again homeless and starving, the drakes went on their weary "
+"way, further and further from their volcanic home. Soon, they came "
+"upon an unusual band of humans..."
+msgstr ""
+"龙人回到山下，才发现谷地已是一片荒芜。照瑟尔的推想，山谷里那点脆弱的生机一直靠双塔的魔力勉强维持。魔力一散，这里便和四周一样，"
+"又成了干旱的沙漠。\n"
+"\n"
+"龙人再次流离失所，忍着饥饿，拖着疲惫的身躯继续赶路，离故乡的火山越来越远。没过多久，他们遇见了一支不同寻常的人类队伍……"
+
+#. [side]: type=Dune Warmaster, type=Dune Paragon, type=Dune Paragon, id=Taneer
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:107
+msgid "Taneer"
+msgstr "塔尼尔"
+
+#. [side]: type=Dune Warmaster, type=Dune Paragon, type=Dune Paragon, id=Taneer
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:124
+msgid "Dunefolk"
+msgstr "沙丘游民"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:139
+msgid "Humans again! I could be happy if I never saw one again."
+msgstr "又是人类！这辈子要是再也见不着一个人类，我就心满意足了。"
+
+#. [message]: speaker=Taneer
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:143
+msgid ""
+"Halt, foul beasts! We have come to defy your wizard masters, and to "
+"destroy you and all the other experiments of those foul mages!"
+msgstr "站住，恶兽！我们此来，是要讨伐你们的法师主子。你们，还有那帮邪法师造出的其他试验品，统统得死！"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:147
+msgid ""
+"You are too late! We have destroyed these mages ourselves! We serve "
+"no man, and look for no trouble. Let us pass."
+msgstr "你们来晚了！那些法师早就死在我们手里了！我们不听命于任何人类，也无意惹事。让我们过去。"
+
+#. [message]: speaker=Taneer
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:151
+msgid ""
+"For years, the wizards of this place have lied and deceived us. If "
+"you are with them, you must perish. And if not, we cannot allow "
+"you, whatever you are, to pillage our lands. You will fall here."
+msgstr ""
+"这里的法师欺瞒我们多年。你们若是他们的同伙，就该死。就算不是，我们也不能放一群来路不明的怪物劫掠我们的家园。你们就葬身此地吧。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:155
+msgid ""
+"You are deceiving yourself, my friend. We have no quarrel with you. "
+"But my people must find a home, and we cannot go back. Our only "
+"path is forward, no matter who stands in our way."
+msgstr "朋友，你这是自欺欺人。我们与你无冤无仇。可我的族人得有个家，而我们已无处可回。不管是谁挡在前面，我们都只有这一条路可走。"
+
+#. [message]: speaker=Taneer
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:159
+msgid "Then I will see you on the field of battle."
+msgstr "那就战场上见。"
+
+#. [message]: speaker=unit
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:173
+msgid ""
+"Your words have proven true, creature. You may be a foul "
+"abomination, but you are an honorable soldier. In death, I salute "
+"you."
+msgstr "怪物，你果然没有说谎。纵然你面目可憎，却也是个光明磊落的战士。临死之前，容我向你致敬。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:193
+msgid "We've breached their lines! Onwards!"
+msgstr "冲破他们的防线了！继续前进！"
+
+#. [message]: speaker=Taneer
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:198
+msgid ""
+"Your words have proven true, creature; it seems you seek no quarrel "
+"between us. I cannot stop you; I see that now. But know that our "
+"own lands are weak and failing. If you seek a land of peace and "
+"plenty, know that I seek it as well, and cannot find it. Farewell."
+msgstr ""
+"怪物，你果然没有说谎。你们的确无意与我们为敌。我也看明白了，我拦不住你们。可你要知道，我们自己的家园也在一天天衰败下去。"
+"倘若你在找一片安宁富饶的土地，我也在找。可我找不到。后会有期。"
+
+#. [message]: speaker=Taneer
+#: A_Fiery_Birth/scenarios/06_Alone_Again.cfg:221
+msgid ""
+"These beasts are proving stronger than I had imagined. Wake the "
+"reserves!"
+msgstr "这些野兽比我料想的还要强。叫醒预备队！"
+
+#. [scenario]: id=07_A_Mighty_Storm
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:4
+msgid "A Mighty Storm"
+msgstr "怒海狂澜"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:21
+msgid ""
+"Menir took the words of the human leader to heart, and the Drakes "
+"passed switfly past the human lands, stopping only to take food "
+"here and there and only under cover of darkness. They left behind "
+"them legends of scaled, winged monsters that carried off cattle on "
+"moonless nights."
+msgstr ""
+"梅尼尔记住了那位人类首领的话。龙人匆匆穿过人类的领地，只偶尔停下来找些吃的，也一定要等天黑才动手。此后，当地便流传着一个传说。"
+"每逢无月之夜，就有背生双翼、身披鳞甲的怪物来叼走牛群。"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:25
+msgid ""
+"At last, the reached a something that Szel had only read of: the "
+"ocean."
+msgstr "终于，他们亲眼见到了大海。那是瑟尔从前只在书上读到过的景象。"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:29
+msgid ""
+"As soon as he saw it, Menir knew that this was his chance for "
+"freedom for both himself and his people. \n"
+"\t\t\t\n"
+"A great council was held among the Drakes and Saurians. Menir "
+"proposed travel over the great sea. Most saw his vision and "
+"acclaimed his choice, while some drakes and saurians, weary of "
+"travel, decided to remain on the shores of the ocean."
+msgstr ""
+"只看了一眼，梅尼尔就知道，自己和族人重获自由的机会来了。\n"
+"\n"
+"龙人与蜥蜴人聚在一起，商议去向。梅尼尔提议横渡大海。大多数人都看到了他眼中的希望，欢呼赞同。也有些龙人和蜥蜴人倦了，不愿再走，"
+"打算留在海边。"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:35
+msgid ""
+"Menir allowed those who wished to do so to separate from the tribe. "
+"But as for himself, he determined to cross the ocean.\n"
+"\t\t\t\n"
+"Many of the drakes flew, but the Saurians and the heavier drakes "
+"formed rafts to cross the great water. One day, a mighty storm blew "
+"the fliers away, while those on the raft had their own difficulties."
+msgstr ""
+"梅尼尔准许愿意留下的人脱离部落。他自己则下定决心，一定要到海的那一头去。\n"
+"\n"
+"许多龙人振翅而起，蜥蜴人和身躯沉重的龙人则扎起木筏，漂洋过海。一天，一场暴风雨刮走了空中的同伴。木筏上的人也遇到了自己的麻烦。"
+
+#. [side]: type=Sea Serpent, type=Sea Serpent, id=serpent1
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:72
+msgid "Foul Serpent"
+msgstr "凶恶的海蛇"
+
+#. [side]: type=Sea Serpent, type=Sea Serpent, id=serpent1
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:91
+msgid "Monsters"
+msgstr "怪物"
+
+#. [objective]: condition=win
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:106
+msgid "Slay the monster leader."
+msgstr "杀死怪物首领"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:138
+msgid ""
+"We have drifted far off course. It will be some time before the "
+"fliers find us."
+msgstr "咱们偏离航线太远了。在天上飞的那些家伙，一时半会儿可找不着咱们。"
+
+#. [message]: speaker=serpent1
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:142
+msgid "Hsssss!"
+msgstr "嘶——！"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:146
+msgid "Oh my."
+msgstr "哎呀。"
+
+#. [message]: speaker=narrator
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:151
+msgid ""
+"This scenario was originally intended to be fought with only "
+"non-flying units. You may play it as originally intended, or bring "
+"Menir back to enable the full recruit list."
+msgstr "按原有规则，本幕只有不会飞的单位出战。你也可以让梅尼尔赶回队里，以便征募全部兵种。"
+
+#. [option]
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:156
+msgid "Bring Menir back!"
+msgstr "让梅尼尔归队！"
+
+#. [message]: speaker=Menir 
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:172
+msgid "Whoo! Ha! Sorry...let me catch my breath."
+msgstr "呼！哈！抱歉……先让我喘口气。"
+
+#. [message]: speaker=Menir 
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:176
+msgid "That was a lot of wind..."
+msgstr "这风可真够大的……"
+
+#. [message]: speaker=Menir 
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:180
+msgid "Dang."
+msgstr "要命。"
+
+#. [message]: speaker=Szel
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:188
+msgid "You good?"
+msgstr "缓过来没？"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:194
+msgid "Yeah, I'm good now. Let's fight!"
+msgstr "嗯，没事了。开打吧！"
+
+#. [message]: speaker=serpent1
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:241
+msgid "*The beast roared in the agony of death.*"
+msgstr "（巨兽在临死的剧痛中发出一声怒吼。）"
+
+#. [unit]: type=Drake Burner, id=Krash
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:254
+msgid "Krash"
+msgstr "克拉什"
+
+#. [message]: speaker=Krash
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:259
+msgid "We have found you! Menir, they are here!"
+msgstr "找到你们了！梅尼尔，他们在这儿！"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/07_A_Mighty_Storm.cfg:265
+msgid "Finally! Let us press on."
+msgstr "总算找到了！咱们接着赶路吧。"
+
+#. [scenario]: id=08_Home_At_Last
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:4
+msgid "Home At Last"
+msgstr "此地为家"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:18
+msgid ""
+"Together again, the drakes pushed on, with fresh fish in their "
+"bellies and the song of freedom in their throats.\n"
+"\t\t\t\n"
+"At last, they found what they had sought: an isolated island, a "
+"volcano, alone in the middle of the ocean. But it would not be easy "
+"to claim, for many other peoples had wrecked there over the years."
+msgstr ""
+"龙人重新会合，吃饱了鲜鱼，放声唱着自由之歌，向大海深处进发。\n"
+"\n"
+"终于，他们找到了苦苦寻觅的地方。一座火山岛，孤悬在茫茫大海中央。可要在岛上立足并不容易。这些年来，不知有多少船只在附近失事，"
+"各族幸存者都流落到了这里。"
+
+#. [side]: type=Bandit, type=Highwayman, id=Krush
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:50
+msgid "Krush"
+msgstr "克鲁什"
+
+#. [side]: type=Bandit, type=Highwayman, id=Krush
+#. [side]: type=Orcish Warrior, type=Orcish Warlord, id=Grunk
+#. [side]: type=Naga Warrior, type=Naga Myrmidon, id=Merkush
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:54
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:84
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:114
+msgid "Castaways"
+msgstr "海难幸存者"
+
+#. [side]: type=Orcish Warrior, type=Orcish Warlord, id=Grunk
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:78
+msgid "Grunk"
+msgstr "格伦克"
+
+#. [side]: type=Naga Warrior, type=Naga Myrmidon, id=Merkush
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:108
+msgid "Merkush"
+msgstr "默库什"
+
+#. [objective]: condition=win
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:137
+msgid "Clear the island of enemy leaders."
+msgstr "击败岛上所有敌方首领"
+
+#. [message]: speaker=Krush
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:165
+msgid ""
+"What is this? More lizards? I'm sick of lizards. If it was up to "
+"me, I would have cooked and killed all you disgusting nagas months "
+"ago."
+msgstr "什么玩意儿？又是蜥蜴？老子看见蜥蜴就烦。要我说，几个月前就该把你们这帮恶心的娜迦全宰了下锅！"
+
+#. [message]: speaker=Merkush
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:169
+msgid ""
+"How dare you? We will deal with you after thessssee intruders."
+msgstr "放肆！等收拾了这群闯入者，再来收拾你……嘶！"
+
+#. [message]: speaker=Grunk
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:173
+msgid ""
+"Stop fighting. We have more important things to deal with. These "
+"flying alligators cannot live here."
+msgstr "别吵了。眼下有更要紧的事。不能让这些会飞的鳄鱼在岛上安家。"
+
+#. [message]: speaker=Menir
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:177
+msgid ""
+"Words like yours once gave me pause, but no more. We are the "
+"Drakes, a proud people, and you will live with us, or die."
+msgstr "从前听到这样的话，我还会犹豫。如今不会了。我们是龙人，是有尊严的一族。要么与我们共居此岛，要么死。"
+
+#. [message]: speaker=Grunk
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:181
+msgid "Jump 'em, boys!"
+msgstr "弟兄们，扑上去！"
+
+#. [message]: speaker=Krush
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:222
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:255
+msgid ""
+"This is why I don't like lizards. As for everyone else, I hope your "
+"bones rot. I hated sharing this island with you."
+msgstr "这就是老子讨厌蜥蜴的缘故。至于你们其他人，愿你们烂得连骨头都不剩。跟你们挤在这座岛上，老子早就受够了。"
+
+#. [message]: speaker=Grunk
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:227
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:260
+msgid "Weakling! We're not going down without a fight!"
+msgstr "孬种！想叫我们束手就擒？做梦！"
+
+#. [message]: speaker=Merkush
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:232
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:265
+msgid "Only the weak perissssssh. We will conquer!"
+msgstr "只有弱者才会死……嘶！胜利是我们的！"
+
+#. [message]: speaker=Grunk
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:294
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:334
+msgid ""
+"Disgusting invaders. What gives you the right to come here? Your "
+"turn will come one day, mark my words."
+msgstr "可恶的入侵者。你们凭什么到这儿来？记住我的话，总有一天，也会轮到你们的。"
+
+#. [message]: speaker=Krush
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:299
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:339
+msgid ""
+"Grunk! You were the only one who understood me. How dare you, you "
+"lizards!"
+msgstr "格伦克！就你一个懂我啊！你们这群蜥蜴，竟敢下这种毒手！"
+
+#. [message]: speaker=Merkush
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:304
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:344
+msgid "Now the fight will really begin!"
+msgstr "这下可要动真格的了！"
+
+#. [message]: speaker=Merkush
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:368
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:406
+msgid "You are worthhy to replace us. I ssssssssalute you."
+msgstr "你们有资格取代我们。嘶……我向你们致敬。"
+
+#. [message]: speaker=Grunk
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:373
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:411
+msgid "Don't salute them! They don't deserve it."
+msgstr "别向他们致敬！他们不配。"
+
+#. [message]: speaker=Krush
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:378
+#: A_Fiery_Birth/scenarios/08_Home_At_Last.cfg:416
+msgid "You won't find us as weak as those snake-men!"
+msgstr "我们可没那帮蛇人那么好欺负！"
+
+#. [scenario]: id=09_Epilogue
+#: A_Fiery_Birth/scenarios/09_Epilogue.cfg:5
+msgid "A Fiery Birth — Epilogue"
+msgstr "烈火初啼·尾声"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/09_Epilogue.cfg:17
+msgid ""
+"With their enemies defeated, the Drakes were free at last. Menir "
+"and Szel settled into the island, building their own villages and "
+"spreading their culture. Each new generation found rebels and "
+"explorers willing to leave to newer realms. Centuries later, when "
+"the island itself grew old and began to sink into the sea, the name "
+"of Menir the Drake was still renowned."
+msgstr ""
+"敌人已败，龙人终于自由了。梅尼尔和瑟尔在岛上安了家。他们建起自己的村庄，把族中的风俗传了下去。此后的每一代，都有人不安于现状，"
+"也有人心向远方，甘愿离岛去闯荡新天地。几百年过去，连这座岛都老了，开始一点点沉入大海。龙人梅尼尔的名字却依然响亮。"
+
+#. [part]
+#: A_Fiery_Birth/scenarios/09_Epilogue.cfg:22
+msgid ""
+"Thus ended the story of the historian of the drakes. A stranger "
+"tale I have never heard. I will journey with them for a time, "
+"before returning to my colleagues at the Academy. I have come to "
+"see that the drakes are a people of worth, a people of strength, "
+"and a people of honor."
+msgstr ""
+"龙人的史家讲到这里，故事便结束了。我生平还从未听过这样离奇的故事。回大学院与同僚重聚之前，我打算再和他们同行一程。如今我才明白，"
+"龙人有力量，重荣誉，是值得敬重的一族。"
+
+# 保留附加组件的英文检索名，中文名只用于说明。
+#. [part]
+#: A_Fiery_Birth/scenarios/09_Epilogue.cfg:27
+msgid ""
+"Thanks for playing! If you enjoyed played A Fiery Birth, you may "
+"enjoy my other campaigns designed to give players experience with "
+"each of the default factions.\n"
+"\t\t\t\n"
+"These campaigns are-\n"
+"Drunkards, Dwarves, and Doubloons (Knalgan Alliance)\n"
+"Asheviere's Shadow (Dunefolk)\n"
+"Goblin's Glory  (Northerners)\n"
+"Shakespeare's Ghost  (Undead)\n"
+"Santa Must Die (Rebels)\n"
+"Wesnoth Creepypasta (Loyalist)."
+msgstr ""
+"感谢游玩！如果你喜欢《烈火初啼》，也许还会喜欢我为其他默认阵营设计的入门战役。\n"
+"\n"
+"在附加组件管理器里搜索以下英文名即可找到它们。\n"
+"《酒鬼、矮人与双金币》Drunkards, Dwarves, and Doubloons（纳尔迦联盟）\n"
+"《艾什薇尔之影》Asheviere's Shadow（沙丘游民）\n"
+"《地精的荣耀》Goblin's Glory（北陆之民）\n"
+"《莎士比亚之魂》Shakespeare's Ghost（亡灵军团）\n"
+"《圣诞老人必须死》Santa Must Die（忠勇义军）\n"
+"《韦诺怪谈》Wesnoth Creepypasta（保王党人）"
