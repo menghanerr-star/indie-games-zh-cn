@@ -1,0 +1,7 @@
+Pillow>=10.1,<13
+numpy>=1.24,<3
+scipy>=1.11,<2
+tcod==16.2.3
+PySDL2==0.9.17
+pysdl2-dll==2.32.10
+
