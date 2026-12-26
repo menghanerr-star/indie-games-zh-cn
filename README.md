@@ -16,14 +16,14 @@
 
 ## 大型剧情模组 · 测试版
 
-两款均为部分汉化。已做离线校验，尚未在正版客户端内验证。请先看[版本要求和安装说明](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.1)，再按压缩包里的 `README.md` 操作。
+[本版安装要求与更新说明](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.2)　·　两款均已做离线检查，尚未在游戏内实测。
 
-| 模组 | 所需游戏与版本 | 本次汉化 | 下载 |
+| 模组 | 需要准备 | 汉化范围 | 下载 |
 | --- | --- | --- | --- |
-| [阿克洛斯 · Archolos](https://store.steampowered.com/app/1467450/) | 《哥特王朝 II：黄金版》与英语版 Archolos 2.0.1 | 《海上来客》从走私船到西尔巴赫村的部分配音字幕，含 896 个对白编号 | [字幕包](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.1/archolos-zh-cn.zip) |
-| [The X-Com Files](https://github.com/SolariusScorch/XComFiles/releases/tag/4.2) | 1994 年《幽浮》、OXCE 8.6 与战役 4.2 | 开局、调查案件与外勤手册等 1,735 条战役文本，另补 289 条菜单 | [汉化包](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.1/x-com-files-zh-cn.zip) |
+| [阿克洛斯 · Archolos](https://store.steampowered.com/app/1467450/) | 《哥特王朝 II：黄金版》、Steam 英语版 2.0.1、Gothic TTF | 第一章开篇至取药返家，含支线与共用对白，共 4,270 个配音编号。选项和日志保留英文 | [字幕包](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.2/archolos-zh-cn.zip) |
+| [幽浮档案 · The X-Com Files](https://github.com/SolariusScorch/XComFiles/releases/tag/4.2) | 1994 年《幽浮》、OXCE 8.6、战役 4.2 | 战役词表 9,820 项，另补译或修订 1,065 项引擎文本，附像素字库 | [汉化包](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.2/x-com-files-zh-cn.zip) |
 
-**觉得《幽浮》的字太小？** 下载[中文案件手册](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.1/XCF-Casebook.html)，用浏览器离线打开。可检索 436 份记录、调整字号，含剧情线索。
+**单独阅读**　[《幽浮档案》中文外勤手册](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.2/XCF-Casebook.html) 可以离线打开，按九个分类检索 2,432 份记录，支持收藏、夜间模式和字号调整。默认显示 44 份入门教程，其他分类含剧透。
 
 ## 社区战役
 
@@ -39,4 +39,4 @@
 
 除各目录和发行包另有说明外，补丁代码与译文按 [GPL v3](LICENSE) 发布。Zero-K 档案译文按 CC BY-NC-SA 4.0 发布，《烈火初啼》译包按 GPL v2 发布。字体采用 SIL OFL 1.1。
 
-《海上来客》译本按 GothicMOD Lizenz 1.0 发布。The X-Com Files 战役译文和案件手册按 CC BY-NC 4.0 发布，扩展菜单和字体映射按 GPL v3 或更高版本发布。原作版权归各自作者，署名与许可见各游戏目录或发行包。
+《海上来客》译本按 GothicMOD Lizenz 1.0 发布。The X-Com Files 战役译文和外勤手册按 CC BY-NC 4.0 发布，引擎译文和字体映射按 GPL v3 或更高版本发布。原作版权归各自作者，署名与许可见各游戏目录或发行包。
