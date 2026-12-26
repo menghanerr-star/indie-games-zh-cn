@@ -1,55 +1,66 @@
 # .Forty-Five · 西部卡牌冒险
 
-[返回游戏目录](https://github.com/menghanerr-star/indie-games-zh-cn) · [下载补丁](https://github.com/menghanerr-star/indie-games-zh-cn/releases)（`forty-five-zh-cn.zip`） · [反馈问题](https://github.com/menghanerr-star/indie-games-zh-cn/issues)
+[返回游戏目录](https://github.com/menghanerr-star/indie-games-zh-cn) · [下载中文补丁](https://github.com/menghanerr-star/indie-games-zh-cn/releases/latest/download/forty-five-zh-cn.zip) · [反馈问题](https://github.com/menghanerr-star/indie-games-zh-cn/issues)
 
-你手里的牌是一颗颗子弹。先装哪一格，弹巢往哪边转，都会改变下一枪。边境上的人也各有说辞，行商忙着推销咒弹，女巫只想夺回家园。
+你手里的每张牌都是一颗子弹。先装哪一格，弹巢往哪边转，都会改变下一枪。水弹镇的行商忙着推销咒弹，塞勒姆的女巫只想夺回家园。
 
-**卡牌与对白预览版**　请自备原作。最容易复现测试环境的是作者发布的 [GitHub v1.0 便携版](https://github.com/blueUserRed/forty-five/releases/tag/v1.0)。下载发行附件 `forty-five-v1.0.zip` 并解压。该版本仍处于早期开发阶段，缺少部分地区和设置。[Steam 版](https://store.steampowered.com/app/2691350/FortyFive/) 更新较多，请先检查版本是否匹配。
+**部分汉化 · Windows**　推荐使用作者发布的 [v1.0 便携版（rc240227）](https://github.com/blueUserRed/forty-five/releases/tag/v1.0)。这是早期版本，缺少部分地区和设置。未验证 [Steam 现行版](https://store.steampowered.com/app/2691350/FortyFive/)。
 
-## 安装与启动
+## 用原版 ZIP 新建中文副本
 
-需要 [Python 3.12（64 位）](https://www.python.org/downloads/windows/)。解压到新目录后，从本页同级目录启动。首次运行会在 `patch/.venv` 中安装[所需依赖](patch/requirements.txt)。请保留整个 `patch` 文件夹。
+1. 安装 [Python 3.12（64 位）](https://www.python.org/downloads/windows/)，保留 Python 启动器或把 Python 加入 PATH。
+2. 将中文补丁解压到新文件夹。下载作者的 [forty-five-v1.0.zip](https://github.com/blueUserRed/forty-five/releases/download/v1.0/forty-five-v1.0.zip)，**保持原文件名，不要解压**，放到 `build_forty_five.cmd` 旁边。请选发行附件，源码 ZIP 缺少游戏资源。
+3. 双击 `build_forty_five.cmd`。首次运行要联网安装[依赖](patch/requirements.txt)。脚本核对原版压缩包，随后在旁边新建 `FortyFive-ZH`。请保留整个 `patch` 文件夹。
+4. 以后双击 **`FortyFive-ZH\zh-cn\play.cmd`** 开始游戏。它会用游戏自带的 Java 加载中文动态提示。直接启动 `forty-five.exe` 会漏掉这部分翻译。
 
-1. 退出游戏，先备份存档，建议在游戏副本上试用。便携版选择解压出的 `forty-five-rc240227`。其他版本找到同时含有 `config/cards.onj`、`maps`、`screens` 和 `fonts` 的目录。
-2. 双击 `build_forty_five.cmd`，在窗口中选取资源目录。程序只读原版文件，在补丁旁生成 `FortyFive-ZH`。如提示版本不匹配、缺少原版图片或目录已存在，请保留原文件，勿强制覆盖。
-3. 确认生成成功后，将 `FortyFive-ZH/zh` **里面的四个文件夹**复制到对应的资源目录，合并文件夹并替换同名文件。请保留 `FortyFive-ZH/original` 中的备份。
-4. 还原时退出游戏，用 `original` 中的四个文件夹按相同方式覆盖。只对制作备份时的同一版本这么做。游戏更新后，请重新解压匹配的原版或在 Steam 验证文件完整性，再生成补丁。
+新副本有独立进度，不会导入旧档。退出游戏后，备份整个 `FortyFive-ZH` 可同时保留存档和旅途中的地图。回到英文版时，启动原来的游戏，或另行解压原版 ZIP。再次生成时请用新目录，已有副本不会被覆盖。
 
 <details>
-<summary>只检查版本，或手动指定输出路径（PowerShell）</summary>
+<summary>已有解压好的原版，怎样安装和还原？</summary>
 
-在含有启动脚本的游戏补丁文件夹执行。请把示例路径换成自己的游戏路径。第一行只检查配置、标签和译文匹配情况，跳过字体图片，也不写入游戏目录。
+1. 退出游戏，备份整个游戏目录。把补丁解压到游戏目录之外，启动脚本旁不要放同名原版 ZIP。
+2. 双击 `build_forty_five.cmd`，选择 `forty-five-rc240227` 或含有 `config/cards.onj`、`maps`、`screens` 和 `fonts` 的资源目录。脚本只读原版，在补丁旁生成 `FortyFive-ZH/zh` 和 `FortyFive-ZH/original`。
+3. 将 `zh` **里面的内容**复制到游戏副本的资源目录，合并文件夹并替换对应文件。若包含 `zh-cn`，请用里面的 `play.cmd` 启动，否则使用游戏原有入口。请保留 `original` 里的原版文件。
+4. 还原时先退出游戏，把同一版本的 `original` 内容复制回去，移走这次新增的 `zh-cn` 文件夹。游戏更新后请用匹配的干净副本重新生成，勿把旧备份覆盖到新版。
 
-```powershell
-py -3.12 patch\forty_five.py "D:\Games\Forty-Five" --check
-.\patch\prepare.cmd
-.\patch\.venv\Scripts\python.exe patch\forty_five.py "D:\Games\Forty-Five" --output ".\FortyFive-ZH-test"
-```
+如提示版本不符，请检查是否已经打过补丁，或混入了不同版本的配置。工具会核对 20 份原版配置。只有通过程序校验且带有原版 Java 的 rc240227 才会生成 `zh-cn`。
+
 </details>
 
-## 汉化范围与测试
+<details>
+<summary>在 PowerShell 中检查版本和指定输出目录</summary>
 
-| 匹配的原版| 译文 | 实际替换 | 牌名 | 悬浮说明关键词 |
+在启动脚本所在目录执行。第一行只检查原版配置和显示文本。如果输入原版 ZIP，`--check` 只校验压缩包，不解压。
+
+```powershell
+py -3.12 patch\forty_five.py "D:\Games\forty-five-rc240227" --check
+.\patch\prepare.cmd
+.\patch\.venv\Scripts\python.exe patch\forty_five.py ".\forty-five-v1.0.zip" --output ".\FortyFive-ZH-new"
+```
+
+</details>
+
+## 汉化范围
+
+| 适配版本 | 配置译文 | 替换位置 | 卡牌 | 关键词 |
 | --- | ---: | ---: | ---: | ---: |
-| [v1.0 源码](https://github.com/blueUserRed/forty-five/tree/v1.0) 对应的便携版 rc240227 | 356 条 | 399 处 | 58 | 11 |
-| [公开配置 9ab0d85](https://github.com/blueUserRed/forty-five/tree/9ab0d85eb94876d5a554208460cf91e3fedb5868) | 425 条 | 480 处 | 75 | 12 |
+| [v1.0 便携版](https://github.com/blueUserRed/forty-five/releases/tag/v1.0) | 361 条 | 404 处 | 58 张 | 11 个 |
+| [公开配置 9ab0d85](https://github.com/blueUserRed/forty-five/tree/9ab0d85eb94876d5a554208460cf91e3fedb5868) | 429 条 | 484 处 | 75 张 | 12 个 |
 
-两版共用许多对白，条数分别统计。工具自动选表。比如亡灵弹离开弹巢后，4 号位的子弹在 v1.0 增加 10 点伤害，在后一版增加 6 点。请勿混用两个版本生成的补丁和备份。
+两版分别统计。工具按版本选择译表。例如亡灵弹离开弹巢后，4 号位的子弹在便携版增加 10 点伤害，在后一版增加 6 点。
 
-- 翻译涵盖卡牌效果、卡面短文、人物对白、选项、教程与部分界面。此次还修订了 51 条旧译，包括寄往塞勒姆的家书、行商的招呼和女巫的警告。保留图标、数值变量和特效标记，省略两处英文单复数后缀。
-- 在独立副本中使用便携版程序自带的配置解析器读取 20 份中文配置，按原版规则验证其中 17 份，检查悬浮说明和 5 套字体。用随版示例存档测试了读写，未使用玩家存档。两套方案都验证了生成与还原，修改的 30 个文件还原后与原文件逐字节一致。后一版的测试使用源码中的配置和字体索引，以及与索引匹配的 v1.0 字体底图。
-- 已按卡牌说明框宽度检查断行。未启动完整图形流程，未实测 Steam 现行版、真实进度存档或全程通关。图片按钮、部分程序内提示和少量制作名单仍为英文。
+- 原图上的英文牌名仍然保留。**鼠标移到牌上**可看中文牌名、效果和短文。状态图标与卡牌说明共用同一份中文解释。教程同时标出原画上的 Shoot（射击）和 Holster（收枪）。
+- 便携版另有 **76 条动态界面译文**，包括开始与继续旅程、放弃本局、清空进度、休整点、地图事件、背包和部分敌人行动。部分贴图、排序项与程序提示仍为英文。
+- 行商会说“瞧见那边的铺子没？我开的，专卖咒弹。棺材嘛，也能预订。”女巫的控诉则是“你们来之前，这里是我们的家。是你们把它抢走了。”
 
-## 译文选读
+## 测试与限制
 
-| 场景 | 原文或语境 | 简体中文 |
-| --- | --- | --- |
-| 巨弹 | 对着塞进左轮的大号子弹发问 | 别问怎么塞进去的。反正塞进去了。 |
-| 水弹镇 | 行商介绍自己的生意 | 瞧见那边的铺子没？我开的，专卖咒术子弹。棺材嘛，也能预订。 |
-| 塞勒姆 | 女巫拦住来客 | 你们闯进来，抢走了一切。这里原是我们的家。 |
+在独立的 rc240227 副本中，使用自带的 Java 和隐藏窗口进行图形测试。测试程序跳过全屏片头，通过游戏事件打开界面。已打赢教程首战，检查 58 张卡的悬浮框、6 组人物的 28 段对白、行商的选项、两种休整界面和测试存档读写。退出、放弃本局和清空进度均只检查提示及取消操作。未使用玩家存档，未完整通关。
+
+两版都验证了字体生成及 30 个文件的还原。9ab0d85 仅做配置和字体测试，使用与索引匹配的 v1.0 字体底图，未运行该版完整游戏。
 
 ## 许可
 
-代码与译文按 [GPL v3](https://github.com/menghanerr-star/indie-games-zh-cn/blob/main/LICENSE) 发布。原作版权归各自作者。中文字体已裁剪并更名，无需安装到系统。
+补丁代码和译文按 [GPL v3](https://github.com/menghanerr-star/indie-games-zh-cn/blob/main/LICENSE) 发布。原作版权归各自作者。动态文字包 `zh-cn/text.jar` 在本机从经校验的原版生成，原程序保持不变。请勿上传生成的游戏副本、字体图集、备份或存档。
 
-`IndieSansCN.otf` 来自 Adobe 的[思源黑体 CN Medium](https://github.com/adobe-fonts/source-han-sans/tree/release/SubsetOTF/CN)，见 [OFL-Sans.txt](patch/OFL-Sans.txt)。生成的字体图集保留玩家本地原版图像，请勿把本地生成目录和原版文件一并上传。
+`IndieSansCN.otf` 是经过裁剪与更名的 Adobe [思源黑体 CN Medium](https://github.com/adobe-fonts/source-han-sans/tree/release/SubsetOTF/CN)，按 [SIL OFL 1.1](patch/OFL-Sans.txt) 分发，无需安装到系统。
