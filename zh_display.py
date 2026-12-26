@@ -10,10 +10,22 @@ warnings.filterwarnings('ignore',category=FutureWarning, module=r'(__main__|xp_l
 words=json.loads(Path(__file__).with_name('armcom2.zh.json').read_text('utf8'))
 months='January February March April May June July August September October November December'.split()
 parts=sorted([k for k in words if len(k)>=4 and '{0}' not in k and k not in ('Normal','Clear','Your','After','While','None','The')],key=len,reverse=True)
-patterns=[(re.compile('(.+?)'.join(map(re.escape,re.split(r'\{\d+\}',k)))),v)
+patterns=[(re.compile('(.+?)'.join(map(re.escape,re.split(r'\{\d+\}',k)))),v,
+           'Severity: ' if 'and suffer' in k else 'Injury: ' if ' injury' in k else '')
           for k,v in words.items() if '{0}' in k]
 terms=re.compile(r'(?<![a-zA-Z])(?:'+'|'.join(map(re.escape,parts))+r')(?![a-zA-Z])')
 dates=re.compile(r'\b('+'|'.join(months)+r') (\d+), (\d{4})\b')
+def injury_label(text):
+    # Light and Heavy also describe vehicles and weather.
+    return words.get('Injury: '+text,words.get(text,text))
+
+def weapon_label(text):
+    # Preserve calibre, range codes and ammunition IDs.
+    name,space,ammo=text.rpartition(' ')
+    if space and ammo.strip('()') in ('HE','AP','APCR','APDS','Smoke'):
+        return words.get(name,name)+space+ammo.replace('Smoke',words['Smoke'])
+    return words.get(text,text)
+
 @lru_cache(maxsize=4096)
 def translate(value):
     if not isinstance(value,str) or not value.strip(): return value
@@ -21,22 +33,43 @@ def translate(value):
     if key in words: return value.replace(key,words[key])
     if key.startswith(', ') and key[2:] in words:
         return value.replace(key,'、'+words[key[2:]])
-    if not re.search(r'[A-Za-z]{3}',key): return value
+    if not re.search(r'[A-Za-z]{2}',key): return value
     value=dates.sub(lambda m:f'{m[3]}年{months.index(m[1])+1}月{m[2]}日',value)
-    for pattern,template in patterns:
+    for pattern,template,prefix in patterns:
         match=pattern.fullmatch(value.strip())
         if match:
-            fields=[words.get(item,item) for item in match.groups()]
+            fields=[words.get(prefix+item,weapon_label(item)) for item in match.groups()]
             return value.replace(match[0],template.format(*fields))
     value=re.sub(r'日 to$', '日至', value)
     return terms.sub(lambda m:words[m[0]],value)
 
 def wrap(text,width=70,**kwargs):
-    lines=textwrap.wrap(translate(text),width,**kwargs)
-    for i in range(1,len(lines)):
-        if lines[i][:1] in '。！？，：、）' and len(lines[i])<width and len(lines[i-1])>1:
-            lines[i]=lines[i-1][-1]+lines[i]
-            lines[i-1]=lines[i-1][:-1]
+    text=translate(text)
+    if not re.search(r'[\u4e00-\u9fff]',text) or width<4 or kwargs.keys()-{'subsequent_indent'}:
+        return textwrap.wrap(text,width,**kwargs)
+    # One grid cell per character. Keep punctuation attached across full lines
+    # and avoid breaking a short alphanumeric model number in two.
+    rest=' '.join(text.split())
+    lines=[]
+    while rest:
+        pad=kwargs.get('subsequent_indent','')[:width-2] if lines else ''
+        end=limit=width-len(pad)
+        if len(rest)>limit:
+            while end>1 and (rest[end] in '。！？，：、）”％%》' or rest[end-1] in '（“《'):
+                end-=1
+            token=re.search(r'[A-Za-z0-9./-]+$',rest[:end])
+            if token and token.start()>0 and re.match(r'[A-Za-z0-9./-]',rest[end]):
+                start=token.start()
+                if rest[start-1] in '（“《':start-=1
+                if rest[:start].strip() and end-start<=limit//2:end=start
+            # A short last line reads better when the whole clause moves together.
+            if len(rest)-end<6:
+                for split in range(end, max(end//2,len(rest)-limit-1), -1):
+                    if rest[split-1] in '，。！？：' and len(rest)-split>=4:
+                        end=split
+                        break
+        lines.append(pad+rest[:end].rstrip())
+        rest=rest[end:].lstrip()
     return lines
 
 def chinese_font(px):
