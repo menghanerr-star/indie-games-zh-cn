@@ -1,10 +1,20 @@
 # 独立游戏简中补丁
 
-[全部发行版](https://github.com/menghanerr-star/indie-games-zh-cn/releases) · [反馈问题](https://github.com/menghanerr-star/indie-games-zh-cn/issues)
+[发行记录](https://github.com/menghanerr-star/indie-games-zh-cn/releases) · [反馈问题](https://github.com/menghanerr-star/indie-games-zh-cn/issues)
 
-**只下载想玩的那一款。** 正式版点游戏名查看说明，测试版见下方独立分区。补丁不含游戏本体，更新前请备份存档。
+按游戏名找到对应行，下载该行的文件即可。补丁不含游戏本体，安装前请备份存档。测试版的适配范围和已知问题见各自的安装说明。
 
 ## 单机游戏
+
+### 测试版
+
+| 游戏 | 类型 | 汉化范围 | 安装与下载 |
+| --- | --- | --- | --- |
+| [女王万岁 · Long Live The Queen](https://www.hanakogames.com/llq.shtml) | 宫廷养成、分支剧情 | 5,678 条独立文本，含剧情、课程、选项和结局，另制 24 张中文界面图 | [安装说明](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.4) · [语言包](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.4/long-live-the-queen-zh-cn.zip) |
+| [经典马拉松 · Classic Marathon（1994）](https://alephone.lhowon.org/games/marathon.html) | 科幻射击 | 初代单人战役 62 份终端记录、41 处定位提示，菜单和操作栏保留英文 | [安装说明](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.3) · [中文终端补丁](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.3/classic-marathon-zh-cn.zip) |
+
+- **女王万岁**　依 PC 版 1.5.14.2 翻译套件制作，已在独立的 Ren’Py 8.5.0 项目中测试。尚未在商业版游戏内验证。安装后到 Preferences → Languages 选择简体中文。
+- **经典马拉松**　离线打开包内的 `Start.html`，选思源黑体或秋叶圆体，载入原版 `Map.scen` 生成独立地图。已在 Aleph One 1.11.1 Windows 独立版抽查显示，尚未逐关通关。**中文地图会停用 Steam 成就，需单独开档。**
 
 ### 正式版
 
@@ -15,14 +25,6 @@
 | [.Forty-Five](forty-five/) · 西部卡牌冒险 | 便携版 v1.0、公开配置 `9ab0d85` | 卡牌、教程、人物对白和部分动态提示 | [ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.2.0/forty-five-zh-cn.zip) |
 
 以上三款均为部分汉化。Windows 构建脚本使用 [Python 3.12（64 位）](https://www.python.org/downloads/windows/)。请按对应版本安装，未验证 Steam 现行版。只想读 Zero-K 档案，可直接打开 ZIP 里的 `Zero-K-Codex.html`，含剧情剧透。
-
-### 测试版
-
-**[经典马拉松 · Classic Marathon（1994）](https://alephone.lhowon.org/games/marathon.html)**　·　科幻射击　·　[中文终端补丁](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.3/classic-marathon-zh-cn.zip)　·　[安装说明](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.3)
-
-初代单人战役的 62 份终端记录和 41 处定位提示已译成简体中文。菜单与操作栏仍为英文。用浏览器离线打开包内的 `Start.html`，选思源黑体或秋叶圆体，再载入原版 `Map.scen` 生成独立地图。
-
-以 Aleph One 1.11.1 的 Windows 独立版为准，已抽查游戏内显示，尚未逐关通关。**中文地图会停用 Steam 成就，需单独开档。**
 
 ## 大型剧情模组 · 测试版
 
@@ -52,3 +54,5 @@
 《海上来客》译本按 GothicMOD Lizenz 1.0 发布。The X-Com Files 战役译文和外勤手册按 CC BY-NC 4.0 发布，引擎译文和字体映射按 GPL v3 或更高版本发布。原作版权归各自作者，署名与许可见各游戏目录或发行包。
 
 《经典马拉松》为非官方、非商业玩家补丁。游戏内容和衍生译文不适用本仓库默认的 GPL 许可。请自备原版游戏，勿转发生成的完整地图。详见[原作数据说明](https://github.com/Aleph-One-Marathon/data-marathon)。
+
+《女王万岁》是基于[官方翻译接口](https://spikycaterpillar.com/long_live_the_queen/translation/)制作的非商业玩家语言包。游戏原文及衍生译文不适用本仓库默认的 GPL 许可，原作权利归 Hanako Games 所有。
