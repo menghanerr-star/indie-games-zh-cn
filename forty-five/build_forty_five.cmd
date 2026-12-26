@@ -2,8 +2,8 @@
 setlocal
 cd /d "%~dp0" || exit /b 1
 set "PYTHONUTF8=1"
-call prepare.cmd || goto failed
-".venv\Scripts\python.exe" forty_five.py || goto failed
+call patch\prepare.cmd || goto failed
+"patch\.venv\Scripts\python.exe" patch\forty_five.py || goto failed
 pause
 exit /b 0
 :failed
