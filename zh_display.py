@@ -19,6 +19,8 @@ def translate(value):
     if not isinstance(value,str) or not value.strip(): return value
     key=value.strip()
     if key in words: return value.replace(key,words[key])
+    if key.startswith(', ') and key[2:] in words:
+        return value.replace(key,'、'+words[key[2:]])
     if not re.search(r'[A-Za-z]{3}',key): return value
     value=dates.sub(lambda m:f'{m[3]}年{months.index(m[1])+1}月{m[2]}日',value)
     for pattern,template in patterns:
