@@ -2,7 +2,7 @@
 
 [全部发行版](https://github.com/menghanerr-star/indie-games-zh-cn/releases) · [反馈问题](https://github.com/menghanerr-star/indie-games-zh-cn/issues)
 
-**只下载想玩的那一款。** 点游戏名查看安装、存档和还原说明。补丁不含游戏本体，更新前请备份存档。
+**只下载想玩的那一款。** 正式版点游戏名查看说明，测试版见下方独立分区。补丁不含游戏本体，更新前请备份存档。
 
 ## 单机游戏
 
@@ -13,6 +13,17 @@
 | [.Forty-Five](forty-five/) · 西部卡牌冒险 | 便携版 v1.0、公开配置 `9ab0d85` | 卡牌、教程、人物对白和部分动态提示 | [ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.2.0/forty-five-zh-cn.zip) |
 
 三款均为部分汉化。Windows 构建脚本使用 [Python 3.12（64 位）](https://www.python.org/downloads/windows/)。请按对应版本安装，未验证 Steam 现行版。只想读 Zero-K 档案，可直接打开 ZIP 里的 `Zero-K-Codex.html`，含剧情剧透。
+
+## 大型剧情模组 · 测试版
+
+两款均为部分汉化。已做离线校验，尚未在正版客户端内验证。请先看[版本要求和安装说明](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.1)，再按压缩包里的 `README.md` 操作。
+
+| 模组 | 所需游戏与版本 | 本次汉化 | 下载 |
+| --- | --- | --- | --- |
+| [阿克洛斯 · Archolos](https://store.steampowered.com/app/1467450/) | 《哥特王朝 II：黄金版》与英语版 Archolos 2.0.1 | 《海上来客》从走私船到西尔巴赫村的部分配音字幕，含 896 个对白编号 | [字幕包](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.1/archolos-zh-cn.zip) |
+| [The X-Com Files](https://github.com/SolariusScorch/XComFiles/releases/tag/4.2) | 1994 年《幽浮》、OXCE 8.6 与战役 4.2 | 开局、调查案件与外勤手册等 1,735 条战役文本，另补 289 条菜单 | [汉化包](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.1/x-com-files-zh-cn.zip) |
+
+**觉得《幽浮》的字太小？** 下载[中文案件手册](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.1/XCF-Casebook.html)，用浏览器离线打开。可检索 436 份记录、调整字号，含剧情线索。
 
 ## 社区战役
 
@@ -26,4 +37,6 @@
 
 遇到问题，请在 [Issues](https://github.com/menghanerr-star/indie-games-zh-cn/issues) 写明游戏版本、界面和重现步骤。截图请遮住个人信息。
 
-除各目录另有说明外，补丁代码与译文按 [GPL v3](LICENSE) 发布。Zero-K 档案译文按 CC BY-NC-SA 4.0 发布，《烈火初啼》译包按 GPL v2 发布。字体采用 SIL OFL 1.1。原作版权归各自作者，署名与许可见各游戏目录。
+除各目录和发行包另有说明外，补丁代码与译文按 [GPL v3](LICENSE) 发布。Zero-K 档案译文按 CC BY-NC-SA 4.0 发布，《烈火初啼》译包按 GPL v2 发布。字体采用 SIL OFL 1.1。
+
+《海上来客》译本按 GothicMOD Lizenz 1.0 发布。The X-Com Files 战役译文和案件手册按 CC BY-NC 4.0 发布，扩展菜单和字体映射按 GPL v3 或更高版本发布。原作版权归各自作者，署名与许可见各游戏目录或发行包。
