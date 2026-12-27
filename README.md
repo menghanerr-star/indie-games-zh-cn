@@ -45,9 +45,10 @@
 
 | 战役 | 所需游戏 | 汉化范围 | 下载 |
 | --- | --- | --- | --- |
+| [来自未知的入侵 · Invasion from the Unknown](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.7) | 韦诺之战 1.18.8，战役 2.2.0.1 | 测试版，含分支与尾声、兵种和能力，共 3,164 条，另补 4 个词条 | [安装说明](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.7) · [ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.7/invasion-from-the-unknown-zh-cn.zip) |
 | [烈火初啼 · A Fiery Birth](wesnoth/a-fiery-birth/) | 韦诺之战 1.18 或 1.20，战役 2.0.1 | 9 场战斗与尾声、分支对白、教学和成就 | [ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.3.0/a-fiery-birth-zh-cn.zip) |
 
-《韦诺之战》本体已有简中。先在“附加组件”中安装这部社区战役，再按说明放入一个语言文件，无需 Python。
+《韦诺之战》本体已有简中。先在“附加组件”中安装对应战役，再按包内说明添加语言文件。《来自未知的入侵》需放入四个文件，《烈火初啼》只需一个。两者均无需 Python。
 
 ## 反馈与许可
 
@@ -64,3 +65,5 @@
 《联合武装》补丁仅含译文差分、字体、工具和说明。字体按 SIL OFL 1.1 提供，原作与引擎的署名及许可详见发行包 `docs` 目录。
 
 《钢铁天空下》是非官方免费修改版。游戏和剧情译文遵循原版免费发行条款。修改版 ScummVM、启动与构建脚本按 GPL v3 或更高版本发布。原作说明和各项许可见发行包内 `NOTICE.txt` 和 `licenses` 目录。
+
+《来自未知的入侵》及其内置组件 Naia 的简中包按 GPL v2 或更高版本发布，译文源码、重建说明和许可随包提供。
