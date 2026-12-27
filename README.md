@@ -10,10 +10,12 @@
 
 | 游戏 | 类型 | 汉化范围 | 安装与下载 |
 | --- | --- | --- | --- |
+| [钢铁天空下 · Beneath a Steel Sky](https://www.scummvm.org/games/#sky) | 科幻解谜 | 1994 年原作，含剧情、选项、物品、终端和片头字幕，共 4,739 条 | [安装说明](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.6) · [中文补丁](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.6/beneath-a-steel-sky-zh-cn.zip) · [源码](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.6/beneath-a-steel-sky-zh-cn-source.zip) |
 | [命令与征服：联合武装 · Combined Arms](https://github.com/Inq8/CAmod/releases/tag/1.10) | 即时战略 | 1.10 单人战役 58 关，含简报、目标、战中对白、菜单和单位说明 | [安装说明](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.5) · [中文补丁](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.5/combined-arms-zh-cn.zip) |
 | [女王万岁 · Long Live The Queen](https://www.hanakogames.com/llq.shtml) | 宫廷养成、分支剧情 | 5,678 条独立文本，含剧情、课程、选项和结局，另制 24 张中文界面图 | [安装说明](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.4) · [语言包](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.4/long-live-the-queen-zh-cn.zip) |
 | [经典马拉松 · Classic Marathon（1994）](https://alephone.lhowon.org/games/marathon.html) | 科幻射击 | 初代单人战役 62 份终端记录、41 处定位提示，菜单和操作栏保留英文 | [安装说明](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.3) · [中文终端补丁](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.3/classic-marathon-zh-cn.zip) |
 
+- **钢铁天空下**　Windows 64 位。准备免费 CD 语音版 1.2 的 `bass-cd-1.2.zip`，原样放到补丁目录，双击 `Run.cmd`。可先开 `Guide.html` 看字幕、验原版。已测试片头、开场和存档读回，尚未逐分支通关。
 - **联合武装**　仅适配 Windows 64 位便携版 1.10。用补丁内的 `Start.html` 选择原版 ZIP，生成独立中文版。首次启动可选“快速安装”。已用原版组件逐关核对菜单和简报，尚未逐关通关。**请单独开档，勿用于联机。**
 - **女王万岁**　依 PC 版 1.5.14.2 翻译套件制作，已在独立的 Ren’Py 8.5.0 项目中测试。尚未在商业版游戏内验证。安装后到 Preferences → Languages 选择简体中文。
 - **经典马拉松**　离线打开包内的 `Start.html`，选思源黑体或秋叶圆体，载入原版 `Map.scen` 生成独立地图。已在 Aleph One 1.11.1 Windows 独立版抽查显示，尚未逐关通关。**中文地图会停用 Steam 成就，需单独开档。**
@@ -60,3 +62,5 @@
 《女王万岁》是基于[官方翻译接口](https://spikycaterpillar.com/long_live_the_queen/translation/)制作的非商业玩家语言包。游戏原文及衍生译文不适用本仓库默认的 GPL 许可，原作权利归 Hanako Games 所有。
 
 《联合武装》补丁仅含译文差分、字体、工具和说明。字体按 SIL OFL 1.1 提供，原作与引擎的署名及许可详见发行包 `docs` 目录。
+
+《钢铁天空下》是非官方免费修改版。游戏和剧情译文遵循原版免费发行条款。修改版 ScummVM、启动与构建脚本按 GPL v3 或更高版本发布。原作说明和各项许可见发行包内 `NOTICE.txt` 和 `licenses` 目录。
