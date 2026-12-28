@@ -8,12 +8,12 @@
 
 ### 剧情与解谜 · Windows 测试版
 
-[本批安装说明与校验值](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.9) · 点击游戏名获取原作。前四款已附中文字体，将补丁的 `game` 文件夹与原作合并即可。建议使用干净副本，先备份存档。
+[《墓地玛丽》02 安装说明与校验值](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.10) · [其余补丁及《墓地玛丽》01](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.9) · 点击游戏名获取原作。前四款已附中文字体，将补丁的 `game` 文件夹与原作合并即可。建议使用干净副本，先备份存档。
 
 | 游戏 | 适配版本 | 汉化范围 | 补丁 |
 | --- | --- | --- | --- |
 | [malViolence](https://madocactus.itch.io/malviolence) · 密室逃脱 | Definitive Edition 1.416 | 1,189 段剧情、三种主要结局、十三种死局，含谜面、证据板、剪贴簿和成就。拼字题用英文 | [下载 ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.9/malviolence-zh-cn.zip) |
-| [墓地玛丽 · Cemetery Mary](https://arcadekitten.itch.io/cemetery-mary) · 悬疑 | 1.0 简中剧情版 01 | 18,328 句、542 处选项及提示，含三条人物路线、真结局、手机和结局题字 | [下载 ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.9/cemetery-mary-zh-cn.zip) |
+| [墓地玛丽 · Cemetery Mary](https://arcadekitten.itch.io/cemetery-mary) · 悬疑 | 1.0 简中精修版 02 | 三条人物线与真结局。修订 3,055 条正文和 24 条选项。独立存档，旧进度请留在 01 | [下载 ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.10/cemetery-mary-zh-cn-02.zip) |
 | [声之湖 · Lake of Voices](https://gbpatch.itch.io/lake-of-voices) · 限时抉择 | 1.1 | 6,867 条正文、103 个不同选项，含分支、尾声、三段花絮与画廊 | [下载 ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.9/lake-of-voices-zh-cn.zip) |
 | [心之碎片 · Heart Fragment](https://heartfragment.itch.io/heartfragment) · 心理悬疑 | 免费第一册 3.1.6 | 凯与克莱夫两条路线，22,788 条正文、761 处菜单及提示，含短信、证据和随手记 | [下载 ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.9/heart-fragment-zh-cn.zip) |
 | [停电医院 · Blackout Hospital](https://arcadekitten.itch.io/blackout-hospital) · 恐怖冒险 | itch.io Windows 剧情版 02 | 三种结局、107 组选项、52 份图片文字。需原版 ZIP 和 Python 3.10+ | [下载 ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.9/blackout-hospital-zh-cn.zip) |
