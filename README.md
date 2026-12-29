@@ -8,7 +8,7 @@
 
 ### 剧情与解谜 · Windows 测试版
 
-安装说明与校验值　[《心之碎片》03](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.12) · [《声之湖》04](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.11) · [《墓地玛丽》02](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.10) · [其他补丁及三款旧版](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.9) · 点击游戏名获取原作。前四款已附中文字体，将补丁的 `game` 文件夹与原作合并即可。建议使用干净副本，先备份存档。
+安装说明与校验值　[《停电医院》04](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.13) · [《心之碎片》03](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.12) · [《声之湖》04](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.11) · [《墓地玛丽》02](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.10) · [其他补丁及四款旧版](https://github.com/menghanerr-star/indie-games-zh-cn/releases/tag/v0.4.0-preview.9) · 点击游戏名获取原作。前四款已附中文字体，将补丁的 `game` 文件夹与原作合并即可。建议使用干净副本，先备份存档。
 
 | 游戏 | 适配版本 | 汉化范围 | 补丁 |
 | --- | --- | --- | --- |
@@ -16,7 +16,7 @@
 | [墓地玛丽 · Cemetery Mary](https://arcadekitten.itch.io/cemetery-mary) · 悬疑 | 1.0 简中精修版 02 | 三条人物线与真结局。修订 3,055 条正文和 24 条选项。独立存档，旧进度请留在 01 | [下载 ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.10/cemetery-mary-zh-cn-02.zip) |
 | [声之湖 · Lake of Voices](https://gbpatch.itch.io/lake-of-voices) · 限时抉择 | 1.1 简中精修版 04 | 全篇修订 4,107 条，含各线尾声和三段花絮。独立存档，旧进度请留在 02 | [下载 ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.11/Lake-of-Voices-1.1-zh-CN-04.zip) |
 | [心之碎片 · Heart Fragment](https://heartfragment.itch.io/heartfragment) · 心理悬疑 | 免费第一册 3.1.6 简中精修版 03 | 凯与克莱夫两线，共 22,788 条正文。本轮修订 1,196 条正文、23 种选项及提示。独立存档，旧进度请留在 02 | [下载 ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.12/Heart-Fragment-Book-One-3.1.6-zh-CN-03.zip) |
-| [停电医院 · Blackout Hospital](https://arcadekitten.itch.io/blackout-hospital) · 恐怖冒险 | itch.io Windows 剧情版 02 | 三种结局、107 组选项、52 份图片文字。需原版 ZIP 和 Python 3.10+ | [下载 ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.9/blackout-hospital-zh-cn.zip) |
+| [停电医院 · Blackout Hospital](https://arcadekitten.itch.io/blackout-hospital) · 恐怖冒险 | itch.io Windows 简中精修版 04 | 三种结局、107 组选项、52 份图片译文。重排日记和谜题线索，修正菜单目标提示。需原版 ZIP 和 Python 3.10+，请另建目录安装 | [下载 ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.13/Blackout-Hospital-Windows-zh-CN-04.zip) |
 | [兔子洞 · Rabbit Hole](https://shortcake-cafe.itch.io/rabbit-hole) · 平台射击 | 1.06 试玩补丁 | 含 25 本藏书、剧情、装备与 81 段语音字幕。需原版工程、匹配的 TurboWarp 运行库和 Python 3.10+ | [下载 ZIP](https://github.com/menghanerr-star/indie-games-zh-cn/releases/download/v0.4.0-preview.9/rabbit-hole-zh-cn.zip) |
 
 各包附安装和还原步骤。部分图中文字、装饰与片尾名单保留英文，未逐路线通关。部分作品含恐怖、强光或突发音效，请先看作者页的内容提示。
